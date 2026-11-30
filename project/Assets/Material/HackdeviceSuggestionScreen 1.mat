@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: HackdeviceSuggestionScreen 1
+  m_Shader: {fileID: 4800000, guid: 0a0605252783270469be5033a3fc09b5, type: 3}
+  m_ShaderKeywords: []
+  m_CustomRenderQueue: -1
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _BumpMap
+        second:
+          m_Texture: {fileID: 2800000, guid: ce78a0e22e27b39408ae2816f61cbb98, type: 3}
+          m_Scale: {x: 0.9, y: 0.6}
+          m_Offset: {x: 0.05, y: 0.05}
+      data:
+        first:
+          name: _Cube
+        second:
+          m_Texture: {fileID: 8900000, guid: b45aa9b2702c026408f30af3fd958fe1, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: 2f9e024e3584ebb428722d70645a4a37, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _ScanlineTexture
+        second:
+          m_Texture: {fileID: 2800000, guid: 85e72fed3842a7a42a8b1918dda0707d, type: 3}
+          m_Scale: {x: 1, y: 127}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _BumpAmt
+        second: 0.01
+      data:
+        first:
+          name: _DiscRadius
+        second: 1
+      data:
+        first:
+          name: _GUICutout
+        second: 1
+      data:
+        first:
+          name: _GlowRadius
+        second: 1.308077
+      data:
+        first:
+          name: _MainTexHeight
+        second: 512
+      data:
+        first:
+          name: _MainTexWidth
+        second: 512
+      data:
+        first:
+          name: _ReflectionStartVal
+        second: 1
+      data:
+        first:
+          name: _ScanlineAmt
+        second: 0.03846154
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 1, g: 1, b: 1, a: 1}
+      data:
+        first:
+          name: _ReflectColor
+        second: {r: 1, g: 1, b: 1, a: 0.5}

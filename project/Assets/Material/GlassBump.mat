@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: GlassBump
+  m_Shader: {fileID: 4800000, guid: 091554b14246dc749afe2bf40748f9f7, type: 3}
+  m_ShaderKeywords: []
+  m_CustomRenderQueue: -1
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _BumpMap
+        second:
+          m_Texture: {fileID: 2800000, guid: 9dbf4202469251041a5296c4019905a2, type: 3}
+          m_Scale: {x: -1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _Cube
+        second:
+          m_Texture: {fileID: 8900000, guid: 63affd0bfccd27842a5d4fae0b8119d3, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: cf343ead9a549d344994ca902290721f, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+      data:
+        first:
+          name: _ScanlineTexture
+        second:
+          m_Texture: {fileID: 0}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _BumpAmt
+        second: 0
+      data:
+        first:
+          name: _DiscRadius
+        second: 1
+      data:
+        first:
+          name: _GlowRadius
+        second: 0.01
+      data:
+        first:
+          name: _MainTexHeight
+        second: 512
+      data:
+        first:
+          name: _MainTexWidth
+        second: 1
+      data:
+        first:
+          name: _ReflectionStartVal
+        second: 0.5
+      data:
+        first:
+          name: _ScanlineAmt
+        second: 0.5
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 0.71323913, g: 0.583469, b: 0.30418003, a: 1}
+      data:
+        first:
+          name: _ReflectColor
+        second: {r: 0.99219084, g: 0.99999994, b: 0.89706194, a: 1}

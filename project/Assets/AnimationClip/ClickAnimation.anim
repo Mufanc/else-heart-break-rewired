@@ -1,0 +1,812 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: ClickAnimation
+  m_AnimationType: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0, y: -0.38275528, z: 0, w: 0.92384976}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: 0, y: -0.38275528, z: 0, w: 0.92384976}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CursorMeshClick_CursorMeshClick
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0, y: 0.60876083, z: 0, w: 0.7933538}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: 0, y: 0.60876083, z: 0, w: 0.7933538}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CursorMeshClick_CursorMeshClick1
+  m_CompressedRotationCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0, y: -0.6178217, z: 0}
+        inSlope: {x: 0, y: 7.6299934, z: 0}
+        outSlope: {x: 0, y: 2.461091, z: 0}
+        tangentMode: 0
+      - time: 0.08333333
+        value: {x: 0, y: -0.41273078, z: 0}
+        inSlope: {x: 0, y: 2.4610908, z: 0}
+        outSlope: {x: 0, y: 2.4610908, z: 0}
+        tangentMode: 0
+      - time: 0.16666667
+        value: {x: 0, y: -0.20763984, z: 0}
+        inSlope: {x: 0, y: 2.461091, z: 0}
+        outSlope: {x: 0, y: 2.461091, z: 0}
+        tangentMode: 0
+      - time: 0.25
+        value: {x: 0, y: -0.002548933, z: 0}
+        inSlope: {x: 0, y: 2.461091, z: 0}
+        outSlope: {x: 0, y: -0.007838249, z: 0}
+        tangentMode: 0
+      - time: 0.33333334
+        value: {x: 0, y: -0.0032021205, z: 0}
+        inSlope: {x: 0, y: -0.00783825, z: 0}
+        outSlope: {x: 0, y: -0.00783825, z: 0}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: 0, y: -0.0045084953, z: 0}
+        inSlope: {x: 0, y: -0.007838249, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CursorMeshClick_CursorMeshClick
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0, y: -0.7271576, z: 0}
+        inSlope: {x: 0, y: 9.468724, z: 0}
+        outSlope: {x: 0, y: 4.2239485, z: 0}
+        tangentMode: 0
+      - time: 0.08333333
+        value: {x: 0, y: -0.37516192, z: 0}
+        inSlope: {x: 0, y: 4.2239485, z: 0}
+        outSlope: {x: 0, y: 4.2239485, z: 0}
+        tangentMode: 0
+      - time: 0.16666667
+        value: {x: 0, y: -0.023166247, z: 0}
+        inSlope: {x: 0, y: 4.2239485, z: 0}
+        outSlope: {x: 0, y: 0.035882633, z: 0}
+        tangentMode: 0
+      - time: 0.33333334
+        value: {x: 0, y: -0.017185807, z: 0}
+        inSlope: {x: 0, y: 0.035882633, z: 0}
+        outSlope: {x: 0, y: 0.014639855, z: 0}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: 0, y: -0.0147458315, z: 0}
+        inSlope: {x: 0, y: 0.014639855, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CursorMeshClick_CursorMeshClick1
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0.5, y: 1, z: 0.5}
+        inSlope: {x: 0, y: 3.8342206, z: 0}
+        outSlope: {x: 0, y: 3.8342206, z: 0}
+        tangentMode: 0
+      - time: 0.16666667
+        value: {x: 0.5, y: 1.6390368, z: 0.5}
+        inSlope: {x: -1.1597472, y: 3.2453732, z: -0.5798736}
+        outSlope: {x: -1.1597472, y: 3.2453732, z: -0.5798736}
+        tangentMode: 0
+      - time: 0.3333333
+        value: {x: 0.113417625, y: 2.1063263, z: 0.33087027}
+        inSlope: {x: -2.3194945, y: 2.509314, z: -1.3047156}
+        outSlope: {x: -2.3194945, y: 2.509314, z: -1.3047156}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: 0.113417625, y: 2.5245454, z: 0.113417625}
+        inSlope: {x: 0, y: 2.656526, z: -1.1597472}
+        outSlope: {x: 0, y: 2.656526, z: -1.1597472}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CursorMeshClick_CursorMeshClick
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: -0.23479521, y: 1.112314, z: -0.23479521}
+        outSlope: {x: -0.23479521, y: -1.5031811, z: -0.23479521}
+        tangentMode: 0
+      - time: 0.16666667
+        value: {x: 0.96086746, y: 0.7494698, z: 0.96086746}
+        inSlope: {x: -0.28242642, y: -1.5031811, z: -0.28242642}
+        outSlope: {x: -0.28242642, y: -3.0205529, z: -0.28242642}
+        tangentMode: 0
+      - time: 0.33333334
+        value: {x: 0.90585786, y: 0.24604431, z: 0.90585786}
+        inSlope: {x: -0.4967666, y: -3.0205529, z: -0.4967666}
+        outSlope: {x: -0.4967666, y: 10.523735, z: -0.4967666}
+        tangentMode: 0
+      - time: 0.5
+        value: {x: 0.7952786, y: 0.24604431, z: 0.7952786}
+        inSlope: {x: -0.6634756, y: 0, z: -0.6634756}
+        outSlope: {x: -0.6634756, y: 0, z: -0.6634756}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CursorMeshClick_CursorMeshClick1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 3.75599E-39, y: 0, z: 0}
+        outSlope: {x: 3.75599E-39, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: CursorMeshDriver1
+  - curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1.7, y: 1.7, z: 1.7}
+        inSlope: {x: -2.7599988, y: -2.7599988, z: -2.7599988}
+        outSlope: {x: -1.6000004, y: -1.6000004, z: -1.6000004}
+        tangentMode: 0
+      - time: 0.25
+        value: {x: 1.3, y: 1.3, z: 1.3}
+        inSlope: {x: -1.6000004, y: -1.6000004, z: -1.6000004}
+        outSlope: {x: -1.6000004, y: -1.6000004, z: -1.6000004}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: GroundCursor
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 12.000001
+        outSlope: 12.000001
+        tangentMode: 0
+      - time: 0.08333333
+        value: 1
+        inSlope: 5.5530167
+        outSlope: 5.5530167
+        tangentMode: 0
+      - time: 0.11666666
+        value: 0.9702011
+        inSlope: -2.0807617
+        outSlope: -2.0807617
+        tangentMode: 0
+      - time: 0.16666667
+        value: 0.80682325
+        inSlope: -3.7450163
+        outSlope: -3.7450163
+        tangentMode: 0
+      - time: 0.2
+        value: 0.66607404
+        inSlope: -4.6090164
+        outSlope: -4.6090164
+        tangentMode: 0
+      - time: 0.3333333
+        value: 0
+        inSlope: -4.9955564
+        outSlope: -4.9955564
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.a
+    path: CursorMeshClick_CursorMeshClick
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 1
+        inSlope: -1.5000001
+        outSlope: -1.5000001
+        tangentMode: 0
+      - time: 0.5
+        value: 0
+        inSlope: -3.0000002
+        outSlope: -3.0000002
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_Enabled
+    path: CursorMeshClick_CursorMeshClick
+    classID: 23
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 42
+        outSlope: 42
+        tangentMode: 0
+      - time: 0.16666667
+        value: 8
+        inSlope: -3.8146973E-06
+        outSlope: -3.8146973E-06
+        tangentMode: 0
+      - time: 0.3333333
+        value: 1
+        inSlope: -42.000008
+        outSlope: -42.000008
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.b
+    path: CursorMeshDriver1
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: -3.6000001
+        outSlope: -3.6000001
+        tangentMode: 0
+      - time: 0.16666667
+        value: 0.4
+        inSlope: 2.3841858E-07
+        outSlope: 2.3841858E-07
+        tangentMode: 0
+      - time: 0.3333333
+        value: 1
+        inSlope: 3.6000006
+        outSlope: 3.6000006
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.g
+    path: CursorMeshDriver1
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 42
+        outSlope: 42
+        tangentMode: 0
+      - time: 0.16666667
+        value: 8
+        inSlope: -3.8146973E-06
+        outSlope: -3.8146973E-06
+        tangentMode: 0
+      - time: 0.3333333
+        value: 1
+        inSlope: -42.000008
+        outSlope: -42.000008
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.r
+    path: CursorMeshDriver1
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Cutoff
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: -2
+        outSlope: -2
+        tangentMode: 0
+      - time: 0.5
+        value: 0
+        inSlope: -2
+        outSlope: -2
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_Enabled
+    path: CursorMeshClick_CursorMeshClick1
+    classID: 23
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 12.000001
+        outSlope: 12.000001
+        tangentMode: 0
+      - time: 0.08333333
+        value: 1
+        inSlope: 5.5530167
+        outSlope: 5.5530167
+        tangentMode: 0
+      - time: 0.11666666
+        value: 0.9702011
+        inSlope: -2.0807617
+        outSlope: -2.0807617
+        tangentMode: 0
+      - time: 0.16666667
+        value: 0.80682325
+        inSlope: -3.7450163
+        outSlope: -3.7450163
+        tangentMode: 0
+      - time: 0.2
+        value: 0.66607404
+        inSlope: -4.6090164
+        outSlope: -4.6090164
+        tangentMode: 0
+      - time: 0.3333333
+        value: 0
+        inSlope: -4.9955564
+        outSlope: -4.9955564
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.a
+    path: CursorMeshClick_CursorMeshClick1
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.r
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.g
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.b
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 64
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.a
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 64
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.b
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 0.015625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.g
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 0.015625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.r
+    path:
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.16666667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_Enabled
+    path:
+    classID: 23
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 42
+        outSlope: -0
+        tangentMode: 0
+      - time: 0.5
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.r
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: -6
+        outSlope: -0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 1
+        inSlope: 0
+        outSlope: -1
+        tangentMode: 0
+      - time: 0.5
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.g
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 42
+        outSlope: -0
+        tangentMode: 0
+      - time: 0.16666667
+        value: 1
+        inSlope: 0
+        outSlope: -0
+        tangentMode: 0
+      - time: 0.5
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.b
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1
+        inSlope: 0
+        outSlope: -0
+        tangentMode: 0
+      - time: 0.08333333
+        value: 1
+        inSlope: -1.2488885
+        outSlope: -1.2488885
+        tangentMode: 0
+      - time: 0.11666666
+        value: 0.9167408
+        inSlope: -3.1080337
+        outSlope: -3.1080337
+        tangentMode: 0
+      - time: 0.16666667
+        value: 0.7308262
+        inSlope: -3.9449573
+        outSlope: -3.9449573
+        tangentMode: 0
+      - time: 0.2
+        value: 0.5917721
+        inSlope: -4.3049574
+        outSlope: -4.3049574
+        tangentMode: 0
+      - time: 0.3333333
+        value: 0
+        inSlope: -4.4382915
+        outSlope: -4.4382915
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _Color.a
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 0.015625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.r
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 0.015625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.g
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 64
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.b
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0.2
+        value: 64
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.a
+    path: GroundCursor
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: m_Enabled
+    path: CursorClickParticle
+    classID: 199
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.00390625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.r
+    path: CursorClickParticle
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.00390625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.g
+    path: CursorClickParticle
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 256
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.b
+    path: CursorClickParticle
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 256
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.a
+    path: CursorClickParticle
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.00390625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.r
+    path: CursorClickParticle2
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.00390625
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.g
+    path: CursorClickParticle2
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 256
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.b
+    path: CursorClickParticle2
+    classID: 21
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 256
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: _MainTex_TexelSize.a
+    path: CursorClickParticle2
+    classID: 21
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 1
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_Events: []

@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: WaterS_5x5
+  m_Shader: {fileID: 4800000, guid: dd1206332ec9a2941ba6d94422abe7bc, type: 3}
+  m_ShaderKeywords: []
+  m_CustomRenderQueue: -1
+  m_SavedProperties:
+    serializedVersion: 2
+    m_TexEnvs:
+      data:
+        first:
+          name: _MainTex
+        second:
+          m_Texture: {fileID: 2800000, guid: ca8a20faa8d704941a37fbdbe04d5a24, type: 3}
+          m_Scale: {x: 1, y: 1}
+          m_Offset: {x: 0, y: 0}
+    m_Floats:
+      data:
+        first:
+          name: _BumpAmt
+        second: 0
+      data:
+        first:
+          name: _Cutoff
+        second: 0.5
+      data:
+        first:
+          name: _DiscRadius
+        second: 1
+      data:
+        first:
+          name: _GlowRadius
+        second: 0
+      data:
+        first:
+          name: _MainTexHeight
+        second: 512
+      data:
+        first:
+          name: _MainTexWidth
+        second: 512
+      data:
+        first:
+          name: _Parallax
+        second: 0.005
+      data:
+        first:
+          name: _ReflectionStartVal
+        second: 0.5
+      data:
+        first:
+          name: _ScanlineAmt
+        second: 0.5
+      data:
+        first:
+          name: _Shininess
+        second: 0.078125
+    m_Colors:
+      data:
+        first:
+          name: _Color
+        second: {r: 0.32462686, g: 0.6492537, b: 0.5266674, a: 1}
+      data:
+        first:
+          name: _Emission
+        second: {r: 0, g: 0, b: 0, a: 0}
+      data:
+        first:
+          name: _ReflectColor
+        second: {r: 1, g: 1, b: 1, a: 0.5}
+      data:
+        first:
+          name: _SpecColor
+        second: {r: 0.5, g: 0.5, b: 0.5, a: 0}

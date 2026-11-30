@@ -1,0 +1,145 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!43 &4300000
+Mesh:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: SafeS
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 36
+    topology: 0
+    firstVertex: 0
+    vertexCount: 24
+    localAABB:
+      m_Center: {x: 5.9604645E-08, y: 0, z: 5.9604645E-08}
+      m_Extent: {x: 0.69428384, y: 0.7857192, z: 0.6229199}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes:
+  m_RootBoneNameHash: 0
+  m_MeshCompression: 0
+  m_StreamCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexBuffer: 000001000200000003000100040005000600040007000500080009000a0008000b0009000c000d000e000c000f000d00100011001200100013001100140015001600140017001500
+  m_Skin: []
+  m_VertexData:
+    m_CurrentChannels: 43
+    m_VertexCount: 24
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 32
+      format: 0
+      dimension: 4
+    m_Streams:
+    - channelMask: 43
+      offset: 0
+      stride: 48
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    - channelMask: 0
+      offset: 0
+      stride: 0
+      dividerOp: 0
+      frequency: 0
+    m_DataSize: 1152
+    _typelessdata: 95bc31bfe52449bfad771fbf0000000000000000000080bfcf50943ed43cbc3e0000803fb8f7a3b500000000000080bf97bc313fe524493fad771fbf0000000000000000000080bf2c0a1a3f9d1c363f0000803fa22b8cb500000000000080bf97bc313fe52449bfad771fbf0000000000000000000080bf2c0a1a3ffe3cbc3e0000803f460618b600000000000080bf95bc31bfe524493fad771fbf0000000000000000000080bfd050943e9d1c363f0000803f0000000000000000000080bf95bc31bfe524493fad771fbf000000000000803f00000000d050943e9d1c363f0000803f0000000000000000000080bf97bc313fe524493faf771f3f000000000000803f000000002c0a1a3fbf187e3f0000803f0000000000000000000080bf97bc313fe524493fad771fbf000000000000803f000000002c0a1a3f9d1c363f0000803f0000000000000000000080bf95bc31bfe524493faf771f3f000000000000803f00000000ce50943ebf187e3f0000803f0000000000000000000080bf95bc31bfe524493faf771f3f00000000000000000000803f82ea693f4231bc3e000080bf0000000000000000000080bf97bc313fe52449bfaf771f3f00000000000000000000803f2c0a1a3f207bbf3c000080bf0000000000000000000080bf97bc313fe524493faf771f3f00000000000000000000803f2c0a1a3f4231bc3e000080bf0000000000000000000080bf95bc31bfe52449bfaf771f3f00000000000000000000803f82ea693f227bbf3c000080bf0000000000000000000080bf95bc31bfe52449bfaf771f3f00000000000080bf00000000cd50943e4741b03d0000803f0000000031be8136000080bf97bc313fe52449bfad771fbf00000000000080bf000000002c0a1a3ffe3cbc3e0000803f00000000889de835000080bf97bc313fe52449bfaf771f3f00000000000080bf000000002c0a1a3fe441b03d0000803f00000000ad1e7a36000080bf95bc31bfe52449bfad771fbf00000000000080bf00000000cf50943ed43cbc3e0000803f00000000f00cf135000080bf97bc313fe52449bfad771fbf0000803f00000000000000002c0a1a3ffe3cbc3e00000000000000000000803f000080bf97bc313fe524493faf771f3f0000803f00000000000000002ef1693f9d1c363f00000000000000000000803f000080bf97bc313fe52449bfaf771f3f0000803f00000000000000002cf1693ffe3cbc3e00000000000000000000803f000080bf97bc313fe524493fad771fbf0000803f00000000000000002c0a1a3f9d1c363f00000000000000000000803f000080bf95bc31bfe52449bfaf771f3f000080bf0000000000000000a3b8e33bfc3cbc3e00000000a04a2836000080bf000080bf95bc31bfe524493fad771fbf000080bf0000000000000000d050943e9d1c363f00000000bb90fa35000080bf000080bf95bc31bfe52449bfad771fbf000080bf0000000000000000cf50943ed43cbc3e000000006fc99236000080bf000080bf95bc31bfe524493faf771f3f000080bf000000000000000083b8e33b9d1c363f0000000000000000000080bf000080bf
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_BindPoses:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data:
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+    m_Colors:
+      m_NumItems: 0
+      m_Data:
+      m_BitSize: 0
+  m_LocalAABB:
+    m_Center: {x: 5.9604645E-08, y: 0, z: 5.9604645E-08}
+    m_Extent: {x: 0.69428384, y: 0.7857192, z: 0.6229199}
+  m_MeshUsageFlags: 13
+  m_MeshOptimized: 1

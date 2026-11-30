@@ -1,0 +1,675 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/MainMenus/FullGameStartScene.unity
+    guid: 277b7345c069b8047900a889a21176eb
+  - enabled: 1
+    path: Assets/RoomScenes/BarYvonne.unity
+    guid: da13286f6d8d5404b8830aa8d6467bac
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsNorth.unity
+    guid: b80d1271001b6ed4d9528b1ca170d833
+  - enabled: 1
+    path: Assets/RoomScenes/Cafe_Exterior.unity
+    guid: 07d27a2b47b0e5643bf3c6d3ea9d8795
+  - enabled: 1
+    path: Assets/RoomScenes/Cafe_Room1.unity
+    guid: dee5f78c93098e841999b1a1668995b7
+  - enabled: 1
+    path: Assets/RoomScenes/Casino_Exterior.unity
+    guid: bfead6e5a6b8bab49ac29aeeff8d299b
+  - enabled: 1
+    path: Assets/RoomScenes/Casino_Floor1.unity
+    guid: e8e1239d8627c9547bdeba29aaaef3f1
+  - enabled: 1
+    path: Assets/RoomScenes/Casino_Floor2.unity
+    guid: 0319ab8de5fc27d4a86a4570ec6961b9
+  - enabled: 1
+    path: Assets/RoomScenes/CharacterRoom.unity
+    guid: 1b4e3cca329f02e4390acbb51052018b
+  - enabled: 1
+    path: Assets/RoomScenes/DreamForest.unity
+    guid: cc59d854e64ac5d4286244f396156ab8
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_Corridor.unity
+    guid: 9ca61a920f24b7b49a14ffe77cf75ee4
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_Exterior.unity
+    guid: 31a74c775253d8d489f8806a6f12f685
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_Floor1.unity
+    guid: 6c9786f5771159b4e9629179ffd5d223
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_Floor2.unity
+    guid: 5c7007a34d4a7d948af63a671cc47941
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_Lobby.unity
+    guid: ade957994af266b4585c2de2a1e161ce
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_Office.unity
+    guid: bc779bca51b059f4085ff99842ea902c
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_ServerRoom.unity
+    guid: 6d8e6f502bff30243a2b162764ce7fbb
+  - enabled: 1
+    path: Assets/RoomScenes/FelixApartment.unity
+    guid: eede01497c648054c9d10cee871af487
+  - enabled: 1
+    path: Assets/RoomScenes/FinanceArea_North.unity
+    guid: e8be9d333c175af4bb2a32354bb2f02b
+  - enabled: 1
+    path: Assets/RoomScenes/FinanceArea_South.unity
+    guid: a82180d2955a29941a527de158778301
+  - enabled: 1
+    path: Assets/RoomScenes/FinanceCentre_ComputerRoom.unity
+    guid: 619f22eac3a5bdd42a29a9c3881a3fce
+  - enabled: 1
+    path: Assets/RoomScenes/Foley.unity
+    guid: 2d6583cb8b605fe41a153f5259ce00f3
+  - enabled: 1
+    path: Assets/RoomScenes/HanksApartment.unity
+    guid: 0ee921627b1a7794483c2986a619a388
+  - enabled: 1
+    path: Assets/RoomScenes/HarborEast.unity
+    guid: 94cbfa8f9bc28b849b826e9b75423972
+  - enabled: 1
+    path: Assets/RoomScenes/HarborNorth.unity
+    guid: ab1f3a7b3ca7b024f8f25cd05c35c42a
+  - enabled: 1
+    path: Assets/RoomScenes/HarborSouth.unity
+    guid: 8f1a540b7fceb3e48b46eae93cae2a0d
+  - enabled: 1
+    path: Assets/RoomScenes/HarborWest.unity
+    guid: 4c7e956ff68134d4c81579b8a8401192
+  - enabled: 1
+    path: Assets/RoomScenes/Hospital_Exterior.unity
+    guid: c8f80665d76555a4b971576a8e7c0c09
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Bathroom.unity
+    guid: 1fbe474b47b111f4b8b12f055f2fd5b5
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Corridor.unity
+    guid: cfaafe0bc5732444aa049646b551f21c
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Diner.unity
+    guid: ff0fd4ab266bc854aa956a1f5137cd04
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Exterior.unity
+    guid: 8c2d4cb5243d7ce40afbdeb8c43567e7
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_LeftSuite.unity
+    guid: 5a9b2bbf93d40644db974c9310c93b8d
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Lobby.unity
+    guid: 23050fc13927921449315d9ae4505afd
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Office.unity
+    guid: 029f234adc5a87545b4dd5b3ce527188
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_RightSuite.unity
+    guid: 205f19feef912cd4289d0d09b15f4471
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Room1.unity
+    guid: 10471db655575f94d96242b810a44cb8
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Room2.unity
+    guid: 2750080d916f36c40b5319b4cd4f25c2
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Room3.unity
+    guid: 746c60f2f1e564c48a627a62d0c961ec
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Room4.unity
+    guid: 61b69ea3a71c24f4eb132d2c85f0073b
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Room5.unity
+    guid: 9fd940ca8edb4874eb922340ea6ce238
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_ServerBasement.unity
+    guid: ddfbc09dcd231a941ae2bcd728a28c0c
+  - enabled: 1
+    path: Assets/RoomScenes/Hotel_Toilet.unity
+    guid: e6b5813abe7e0724eb41f259aa391a73
+  - enabled: 1
+    path: Assets/RoomScenes/HouseBuilder.unity
+    guid: 7e16c9707d8afed4dbb6b5d32de56058
+  - enabled: 1
+    path: Assets/RoomScenes/HouseBuilder2.unity
+    guid: 5000a4cdfb7059b4eaaf7cee0113a810
+  - enabled: 1
+    path: Assets/RoomScenes/Hut.unity
+    guid: 08c2adbc6764cdc4082b49ae7b3cde2b
+  - enabled: 1
+    path: Assets/RoomScenes/Internet.unity
+    guid: 9d46679951a0fc54ba453451a1c2510a
+  - enabled: 1
+    path: Assets/RoomScenes/Inventory.unity
+    guid: 5efc6e1eae82f7c4da1f4088ced7397c
+  - enabled: 1
+    path: Assets/RoomScenes/Lab.unity
+    guid: d0ecaeb51552cba49b3a04e5b91f275d
+  - enabled: 1
+    path: Assets/RoomScenes/LabB.unity
+    guid: 9d302f30b9dcd2e4e81470021e6352a0
+  - enabled: 1
+    path: Assets/RoomScenes/Lodge_Entry.unity
+    guid: ab4cc187d98b8f24abbd3759a0927216
+  - enabled: 1
+    path: Assets/RoomScenes/Lodge_FirstCorridor.unity
+    guid: 809d4ee10cd8a9e42a1200587cc704cd
+  - enabled: 1
+    path: Assets/RoomScenes/Lodge_Room1.unity
+    guid: 15db0d1b81e47ed44a6be64b1240d73e
+  - enabled: 1
+    path: Assets/RoomScenes/Lodge_Room2.unity
+    guid: 4e84bb7abb19492469912d6c1022fa27
+  - enabled: 1
+    path: Assets/UtilityScenes/InternetOutro.unity
+    guid: 4ce3e988a79f6f24f82c0a683fe13bf0
+  - enabled: 1
+    path: Assets/RoomScenes/Lodge_SecondCorridor.unity
+    guid: f8ede603d0b946044acf294952af2c01
+  - enabled: 1
+    path: Assets/RoomScenes/Lodge_Underwater.unity
+    guid: 7411499849fa7ca4491586fe4f45fabb
+  - enabled: 1
+    path: Assets/RoomScenes/Mines_ClubDot.unity
+    guid: 17172735f381bd84d9d972b8be2c9e93
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Cells.unity
+    guid: 7556471749d2aba4a8b82cb08b4d83c8
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_ChamberOfNumbers.unity
+    guid: c99dd42c055935b428573b5715586fad
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_CorridorLevel1.unity
+    guid: f79200c0f3e330f459b9b37bc812c129
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_CorridorLevel2a.unity
+    guid: c2a4e19f5bbb7dd49991b02a05e4a7a8
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_CorridorLevel2b.unity
+    guid: ac6bd76186a51cc4097e44f5f2a41a2c
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_CorridorLevel3.unity
+    guid: fca589d4abda70c4194abb0968553933
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Elevator1.unity
+    guid: c85187c5e6e3e19409b2ee4578e0787d
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Elevator2.unity
+    guid: ee8e6e08d0a31394383458319c16d3e6
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Elevator3.unity
+    guid: 5ae935895ffd0ab44bd4b13639da33e9
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Elevator4.unity
+    guid: 2b85749581215c14f90e34b9853fea9d
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_ExperimentHall.unity
+    guid: a596561bac2a93142a6fbc54974d0a94
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Exterior.unity
+    guid: 8c7a2e1a3010cb54e88fdc3f62750c1d
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_FinalHall.unity
+    guid: b005f27a50f50a84ea66dbaae5ef27db
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_GuardKitchen.unity
+    guid: 6f0982b214749ca49a98402f8901c605
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_InteriorPieces.unity
+    guid: ab29f3282c893244fa900ba74aae999f
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Lobby.unity
+    guid: cdd6210ed7d820946a70dc6bc14e4a92
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_MeetingRoom.unity
+    guid: 53b790f6428e7d54380b226a5ba8e3dd
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_MonadsOffice.unity
+    guid: 9ba50bb244f946a41a3177d89fe6e2e9
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Offices1.unity
+    guid: ab9ecfb1bae36b34f961e97df38a07c6
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Offices2.unity
+    guid: 90dac9b45a0c77547b426559b6debc05
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Offices3.unity
+    guid: 1be6c8e7d7beb2448a3a91dd142d6477
+  - enabled: 1
+    path: Assets/RoomScenes/Ministry_Offices4.unity
+    guid: d2ca4b444fa1b3d49849218a6e68bdce
+  - enabled: 1
+    path: Assets/RoomScenes/MonadsApartment.unity
+    guid: 2730ceef4668bcf4d9bc48723ac2ae66
+  - enabled: 1
+    path: Assets/RoomScenes/NickeRoom.unity
+    guid: d93759cebfdd73442ba90fc92e4dc54e
+  - enabled: 1
+    path: Assets/RoomScenes/NorthHarborOtherStorage.unity
+    guid: 94fc1e61e1db8a74782d6aabc49bd3cd
+  - enabled: 1
+    path: Assets/RoomScenes/NorthHarborStorage.unity
+    guid: fa6c0b1778fc916408a3b0d765b86a9b
+  - enabled: 1
+    path: Assets/RoomScenes/OutsideFelixApartment.unity
+    guid: c061cffaca50ac848baf0283c1522984
+  - enabled: 1
+    path: Assets/RoomScenes/OutsidePetrasApartment.unity
+    guid: 2e785b673cfa08d42982eeb4d9d25331
+  - enabled: 1
+    path: Assets/RoomScenes/PalindromeDome.unity
+    guid: b91aaaccb0ecea44eacdd0c272b6896d
+  - enabled: 1
+    path: Assets/RoomScenes/PetrasApartment.unity
+    guid: a54cefd48ac9de7449dd8a1422786a27
+  - enabled: 1
+    path: Assets/RoomScenes/PixiesApartment.unity
+    guid: 6852ac122370c9948be96ff0169ee7b1
+  - enabled: 1
+    path: Assets/RoomScenes/Plaza.unity
+    guid: cac3a4ab2d3ffb34a9368774b14b6666
+  - enabled: 1
+    path: Assets/RoomScenes/PlazaBackstreet.unity
+    guid: d9ba3510196ddb246867b98630973c87
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Attic.unity
+    guid: 9ed77f4977aa445438ff1137f5dca654
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Bedroom.unity
+    guid: 68177cda2b1e28740a9e8868e28eb2d8
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Corridor.unity
+    guid: 500c9bcd3c6699a4faabed40c3dd3607
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_DestinyRoom.unity
+    guid: 838ae456f85e61643a8a5ce159bf8f61
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Elevator.unity
+    guid: 6965f247f5f1671449feda04bcec2ced
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Exterior.unity
+    guid: b2bb2e0a1a429c9479b8fd8c8270ae76
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_HackerRoom.unity
+    guid: b478dd20237f2684097c9b0b32a5ff94
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Lobby2.unity
+    guid: 8f033ade9045ed843911c2b2f09a68eb
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Lobby3.unity
+    guid: 02ab9268585d6bb4f8e38b1e659059b0
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Lobby4.unity
+    guid: 83846d746ce7e824484ee0987eab34c6
+  - enabled: 1
+    path: Assets/RoomScenes/PoorDesolateBuilding1_Toilet.unity
+    guid: 8bc766afa1882884e93dc8289143eab0
+  - enabled: 1
+    path: Assets/RoomScenes/SebastiansApartment.unity
+    guid: 0e45c7107bc6a4b44a2dd553349c107a
+  - enabled: 1
+    path: Assets/RoomScenes/ShoeStore.unity
+    guid: e42e70c4a30be004597f0a6fd35d4286
+  - enabled: 1
+    path: Assets/RoomScenes/ShoeStore_Storage.unity
+    guid: d1ae3ef33d250e444acd28ad9455313f
+  - enabled: 1
+    path: Assets/RoomScenes/SodaStorage.unity
+    guid: a46842419c0fc384abc8194205fedb2f
+  - enabled: 1
+    path: Assets/RoomScenes/StationNorth.unity
+    guid: c409b7d1f16a77b428ae8ca8ac2d3b98
+  - enabled: 1
+    path: Assets/RoomScenes/TerminalTest2.unity
+    guid: 7f5c8376263e88a41b7a9d122f8c90e8
+  - enabled: 1
+    path: Assets/RoomScenes/Testing.unity
+    guid: b1c742f21c3af58449cd1aeae3e744b6
+  - enabled: 1
+    path: Assets/RoomScenes/Testing_Cubbard_locker.unity
+    guid: ec1fbe39db31a894c9ed92eca29b91ee
+  - enabled: 1
+    path: Assets/RoomScenes/Testing2.unity
+    guid: 9f6227c7d161ce744ab21f4759ab3d38
+  - enabled: 1
+    path: Assets/RoomScenes/Testing3.unity
+    guid: 8f16659c6c8c6ce4bbae7df82bb2882d
+  - enabled: 1
+    path: Assets/RoomScenes/Testing4.unity
+    guid: 0b00e1a1e16b74140ba45bfdce31c5f3
+  - enabled: 1
+    path: Assets/RoomScenes/TouristOffice.unity
+    guid: d05729a5dfcc5734e903fa00b8d85919
+  - enabled: 1
+    path: Assets/RoomScenes/YulianApartment.unity
+    guid: a86c9840cea514e4d93a3f7113772c5f
+  - enabled: 1
+    path: Assets/UtilityScenes/Baka.unity
+    guid: 0e71278ffb05ad14cada53d03f3f09a4
+  - enabled: 1
+    path: Assets/UtilityScenes/CoordCreatorScene.unity
+    guid: 40413437cc2661a4cac29efddcbfd71e
+  - enabled: 1
+    path: Assets/UtilityScenes/DoorBuilding.unity
+    guid: 4c0dab70199db6743846d031e6fc02a1
+  - enabled: 1
+    path: Assets/UtilityScenes/Empty.unity
+    guid: 5cc279c2d417bf943bbcf5c78937bc8f
+  - enabled: 1
+    path: Assets/UtilityScenes/HackDeviceBuildScene.unity
+    guid: f665e9e672a2a354e987e4fbcddc5342
+  - enabled: 1
+    path: Assets/UtilityScenes/HackingCoordTestScene.unity
+    guid: eb44c914d38d8944eaf64169926ad65b
+  - enabled: 1
+    path: Assets/UtilityScenes/InternetEffectTestingGrounds.unity
+    guid: 76cf9aad3f86d8a4a9c8a886b8da4af7
+  - enabled: 1
+    path: Assets/UtilityScenes/MonitorTesting.unity
+    guid: e1b93e8eb37e31545ad3879272e69b2f
+  - enabled: 1
+    path: Assets/UtilityScenes/PROBEscene.unity
+    guid: c21e803c991ccd4409712475f61b5f65
+  - enabled: 1
+    path: Assets/UtilityScenes/UpAndDown.unity
+    guid: 8a6e3071872192b438da65d33b9c1f2d
+  - enabled: 1
+    path: Assets/UtilityScenes/WaterTestingGrounds.unity
+    guid: 29bf5250ea69d964eb0201f26a50f6ea
+  - enabled: 1
+    path: Assets/UtilityScenes/WindTestingGrounds.unity
+    guid: 616c9ffef53e671428687e37180a823c
+  - enabled: 1
+    path: Assets/RoomScenes/PoliceOffice_Exterior.unity
+    guid: e7d1fa12253075e48a92a9e8282a427b
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsApartments_Corridor1a.unity
+    guid: 0137552cbd2e32f449d53b82b45e6b6c
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsApartments_Corridor2a.unity
+    guid: e5767454e373c10409e9ce55d351cbb7
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsApartments_Room1.unity
+    guid: 8b63244e11a0f3543b66edd85164a9db
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsApartments_GhostApartment.unity
+    guid: c27b722664c19b74f86832d54256a5d4
+  - enabled: 1
+    path: Assets/RoomScenes/Factory_RecieverRoom.unity
+    guid: 45ccd6441842f5c409a8683035c5dd2b
+  - enabled: 1
+    path: Assets/RoomScenes/Mines_Entry.unity
+    guid: f18560b1ef066df44b069420107b90ed
+  - enabled: 1
+    path: Assets/RoomScenes/Tram_Interior.unity
+    guid: 0909ba276ed53234e92740af3fd833c8
+  - enabled: 1
+    path: Assets/RoomScenes/HomeApartment.unity
+    guid: b79fa713ee57f9e41a2290276e7a4757
+  - enabled: 1
+    path: Assets/UtilityScenes/TramTesting.unity
+    guid: 6661ebbdc21eace4d8de30e4e6c28ca0
+  - enabled: 1
+    path: Assets/RoomScenes/Tram_Interior3.unity
+    guid: 6b53bd2b2208da34caf2ba74e60d544d
+  - enabled: 1
+    path: Assets/RoomScenes/Tram_Interior4.unity
+    guid: 2cf1a01aec0d8b041a48db583285bd7c
+  - enabled: 1
+    path: Assets/RoomScenes/FancyHouse2.unity
+    guid: 6f2ff5149bdc3b34f9e34072aaaac9b7
+  - enabled: 1
+    path: Assets/RoomScenes/FancyHouse1.unity
+    guid: 409dcafd8b6f0d74b9ec15732f394595
+  - enabled: 1
+    path: Assets/RoomScenes/TinyBarn.unity
+    guid: c5f81646af6f28340a40912ae99bb3c5
+  - enabled: 1
+    path: Assets/RoomScenes/Tram_Interior2.unity
+    guid: 7821b8e79b3fe9c4f8308ccdb3f3387e
+  - enabled: 1
+    path: Assets/UtilityScenes/StartScene.unity
+    guid: 93f2500f0b743fc49b147b200be35e65
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsToCasinoPier.unity
+    guid: fe135251bc2c9b2488774db271869e57
+  - enabled: 1
+    path: Assets/RoomScenes/HomeApartmentCorridor.unity
+    guid: 6ec93b61b369ad54eb1b957284c04298
+  - enabled: 1
+    path: Assets/RoomScenes/HomeApartmentSebbeRoom.unity
+    guid: e5bc0c13c91f8ae4dbb9247355065822
+  - enabled: 1
+    path: Assets/RoomScenes/BlaKnutenRoom1.unity
+    guid: 1c411f5ca58424c4085168039e1ee8e7
+  - enabled: 1
+    path: Assets/RoomScenes/FerryCabin.unity
+    guid: 7a09cd5601ccfa946b97637588b7f944
+  - enabled: 1
+    path: Assets/RoomScenes/FerryCorridour.unity
+    guid: cf9c607adaf9f8b47b0026a20f53c02c
+  - enabled: 1
+    path: Assets/RoomScenes/LongsonApartment.unity
+    guid: 1a9f3e3dbb1703140bc2d89e1e1a5227
+  - enabled: 1
+    path: Assets/RoomScenes/MineCart_Interior.unity
+    guid: 024bf7b9fef906b4ba95097cf31a75e8
+  - enabled: 1
+    path: Assets/RoomScenes/TownHall.unity
+    guid: 9c8f8a52e3c88c343935607395167b65
+  - enabled: 1
+    path: Assets/RoomScenes/Frank_Room.unity
+    guid: 50e1c4bc74fe01e40931cf8fa7fe6d90
+  - enabled: 1
+    path: Assets/RoomScenes/DorisGardens_East.unity
+    guid: 9637838f6e32f71499bdeca40dc14cc2
+  - enabled: 1
+    path: Assets/RoomScenes/DorisGardens_West.unity
+    guid: 89892851ab848d94f917c489f3ef125e
+  - enabled: 1
+    path: Assets/RoomScenes/RadioStation.unity
+    guid: 80d6c2ca72e72a240a711e3732daf071
+  - enabled: 1
+    path: Assets/RoomScenes/RadioStationEntry.unity
+    guid: 87a2c2dc359415848a44bff9f765ae26
+  - enabled: 1
+    path: Assets/RoomScenes/RadioStationElevator.unity
+    guid: c90c93022ee0d5346abc164b9ab911d6
+  - enabled: 1
+    path: Assets/RoomScenes/BetweenFelixAndLongson.unity
+    guid: b4fe5437c10b5fc4eb02fdd2fac77c5e
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsApartments_Corridor1b.unity
+    guid: e883b2ba6a6dbaf4a86cfdc83374b4ec
+  - enabled: 1
+    path: Assets/RoomScenes/BurrowsApartments_Corridor2b.unity
+    guid: 559d3c0aa5c63ee4f92a09a2bf57eb5c
+  - enabled: 1
+    path: Assets/RoomScenes/BureucratApartment1.unity
+    guid: a47b913297799d74aac0f44c4466d521
+  - enabled: 1
+    path: Assets/RoomScenes/BureucratApartment2.unity
+    guid: 791eb051f366e7648b1816c6d83eec3d
+  - enabled: 1
+    path: Assets/RoomScenes/BureucratApartment3.unity
+    guid: cc96910275603204e8758a0c7ad52286
+  - enabled: 1
+    path: Assets/RoomScenes/BureucratApartment4.unity
+    guid: 9ddfdac43b179a947ac48fa3ca2c853d
+  - enabled: 1
+    path: Assets/RoomScenes/BureucratApartment5.unity
+    guid: 898a450d789f8d14d9e1dab036983431
+  - enabled: 1
+    path: Assets/RoomScenes/FancyHouseTemp.unity
+    guid: d02c1210870039e45893bd3971eb0714
+  - enabled: 1
+    path: Assets/RoomScenes/FancyHouse1BedRoom.unity
+    guid: 8922536e2d425ab4b9412d251001cbf7
+  - enabled: 1
+    path: Assets/RoomScenes/FancyHouse2BedRoom.unity
+    guid: 6fbc0718485bf9f4dad997b5d684956b
+  - enabled: 1
+    path: Assets/RoomScenes/DorianApartment.unity
+    guid: 49211649606a67f44a509b4da8b8f470
+  - enabled: 1
+    path: Assets/RoomScenes/FibApartment.unity
+    guid: d8b932144e09eae4da1efdcbf54c72df
+  - enabled: 1
+    path: Assets/RoomScenes/DesolateHouseLobby.unity
+    guid: 3f8e97e6ff6b5f748a5607933111718f
+  - enabled: 1
+    path: Assets/RoomScenes/BetweenDesolateHouseAndResidentHouse.unity
+    guid: c2ad90e242bf76f4f8dda36ba7bcb0bb
+  - enabled: 1
+    path: Assets/RoomScenes/DesolateHouseCorridor.unity
+    guid: bc908dfa8f3edfa448b444556a5f7455
+  - enabled: 1
+    path: Assets/RoomScenes/RentingApartmentsLobby.unity
+    guid: 70fce43a0e147b6489e2816f4ddb7b12
+  - enabled: 1
+    path: Assets/RoomScenes/AmandaApartment.unity
+    guid: 6f77c3ac312fec2478f6c5ca5e0c126a
+  - enabled: 1
+    path: Assets/RoomScenes/IvanApartment.unity
+    guid: 983eb83a32be0dc4391a3facee201d8a
+  - enabled: 1
+    path: Assets/RoomScenes/IvanToilet.unity
+    guid: f14140ee0395ee04582173f63ff13899
+  - enabled: 1
+    path: Assets/RoomScenes/HarbWestHouseLobby.unity
+    guid: 36eca579bc5ffc94caaf38c337fad893
+  - enabled: 1
+    path: Assets/RoomScenes/HarborWestHouseRoom1.unity
+    guid: 25393365d179b284ea8a6953857e0a39
+  - enabled: 1
+    path: Assets/RoomScenes/HarborWestHiddenStorage.unity
+    guid: 59f77d834d420df40a463e893cee9ad7
+  - enabled: 1
+    path: Assets/RoomScenes/HarborWestHiddenCorridor.unity
+    guid: 337bee596d2d06a48a35efc494349fda
+  - enabled: 1
+    path: Assets/RoomScenes/HarborSouthHiddenStorage.unity
+    guid: fb3f0fa4aa96b674db8ba54c28a0e69e
+  - enabled: 1
+    path: Assets/RoomScenes/NiniApartment.unity
+    guid: fb70ccd5456fe4149953266348aec408
+  - enabled: 1
+    path: Assets/RoomScenes/ReceptionistApartment.unity
+    guid: 091a727da53d47d429a13bc9386c7762
+  - enabled: 1
+    path: Assets/RoomScenes/CafeExtRentingHouseLobby.unity
+    guid: a13a4da028347b84483029f0881a6fb1
+  - enabled: 1
+    path: Assets/RoomScenes/GlennApartment.unity
+    guid: 4e54d15b85e01c04daecf6223b4f529f
+  - enabled: 1
+    path: Assets/RoomScenes/TouristGirlApartment.unity
+    guid: 97989e84e146a7b4fbdd96611d0bd41f
+  - enabled: 1
+    path: Assets/RoomScenes/KafkaApartment.unity
+    guid: 0666404ebec0c934e872ed78876aef00
+  - enabled: 1
+    path: Assets/RoomScenes/TowerApartmentsLobby.unity
+    guid: 62c6e5343c3f09f419fd40dcbc368fa3
+  - enabled: 1
+    path: Assets/RoomScenes/PandaApartment.unity
+    guid: 571117a246ffddc48b1d6dc1dd1bfa07
+  - enabled: 1
+    path: Assets/RoomScenes/EmmaApartment.unity
+    guid: 61f4d578d4eea2b44a51e76f01e221a4
+  - enabled: 1
+    path: Assets/RoomScenes/EmmaBedRoom.unity
+    guid: d2ad313d3adbc3d4ead9c350f18ace28
+  - enabled: 1
+    path: Assets/RoomScenes/FancyHouse3.unity
+    guid: f75c0cebac39ddf4f89abe491e39ff1b
+  - enabled: 1
+    path: Assets/RoomScenes/FancyHouse3BedRoom.unity
+    guid: 303f78efb8a27b742826e77561a30f3a
+  - enabled: 1
+    path: Assets/RoomScenes/PandaElevator.unity
+    guid: ea04fc819f7fbd143abf11cd41c4dd83
+  - enabled: 1
+    path: Assets/RoomScenes/Seaschack1.unity
+    guid: d0d8b2c382bad4e448d7d846f8802d77
+  - enabled: 1
+    path: Assets/RoomScenes/Seaschack2.unity
+    guid: 8bac7e6dce8d7674b98d8702dee68aac
+  - enabled: 1
+    path: Assets/RoomScenes/BobSchack.unity
+    guid: 93f1a7b8315a9e64790e8e90558cefc4
+  - enabled: 1
+    path: Assets/RoomScenes/CasinoWorkerApartment1.unity
+    guid: 5729072b7c58ad24e9e24c3be568f326
+  - enabled: 1
+    path: Assets/RoomScenes/CasinoBartenderApartment1.unity
+    guid: 0d849415bf8ad6c4182732591fa2c957
+  - enabled: 1
+    path: Assets/RoomScenes/Hospital_ExteriorApartmentLobby.unity
+    guid: c97e924e7fee1b14eb6cde1253e8808c
+  - enabled: 1
+    path: Assets/UtilityScenes/Intro.unity
+    guid: 386adc8af4acde14d8f985aeb2a0a792
+  - enabled: 1
+    path: Assets/RoomScenes/PixieCloset.unity
+    guid: 2adf8770f6bda564884b64823e9f5e45
+  - enabled: 1
+    path: Assets/RoomScenes/FibSchack.unity
+    guid: 17469439acfcae6418118ba223e903d0
+  - enabled: 1
+    path: Assets/RoomScenes/YvonneToilet.unity
+    guid: 3bb59617885c8e24ca1ebbf7e4794095
+  - enabled: 1
+    path: Assets/RoomScenes/NorthSewer1.unity
+    guid: 7e9fd9b8ef960bf4ba20b99852e28c66
+  - enabled: 1
+    path: Assets/RoomScenes/NorthSewer2.unity
+    guid: 18c3f7be7e86c3e46add236f4b846d2f
+  - enabled: 1
+    path: Assets/RoomScenes/SewerWestStairwell.unity
+    guid: c778ce7e77b94de488a75f290ec41f47
+  - enabled: 1
+    path: Assets/RoomScenes/SewerWestStairwell2.unity
+    guid: b2b97fa3098165241b41c05015d02f25
+  - enabled: 1
+    path: Assets/RoomScenes/HarbSouthSewer.unity
+    guid: a9f38ad4b1d54f043b82d3d7f1e1a229
+  - enabled: 1
+    path: Assets/RoomScenes/SecretArcade.unity
+    guid: b1bc97e6cd1f7bb489c5386dc93213e5
+  - enabled: 1
+    path: Assets/RoomScenes/HarbSouthSewer2.unity
+    guid: 5eb736117e933924999f13e5baa4836f
+  - enabled: 1
+    path: Assets/RoomScenes/ArcadeHall.unity
+    guid: a0877b787c9c450408362936ea15c479
+  - enabled: 1
+    path: Assets/RoomScenes/TinyBarnToilet.unity
+    guid: 16e2bdd6a80a09e4397f6809a4cfdb8c
+  - enabled: 1
+    path: Assets/RoomScenes/HarbSouthTower.unity
+    guid: 567a104497b34a44d9ce587618123a64
+  - enabled: 1
+    path: Assets/RoomScenes/RadioStationToilet.unity
+    guid: 5200957d1263a6c4c9ab5f8f78352d7e
+  - enabled: 1
+    path: Assets/RoomScenes/LongsonOffice.unity
+    guid: 3dfb4f04c3c259443a6dcd56265946a3
+  - enabled: 1
+    path: Assets/RoomScenes/HarbSouthSchack.unity
+    guid: 76b29b3d61ecd5847890f8add7fa8137
+  - enabled: 1
+    path: Assets/RoomScenes/PoliceOfficeInterior.unity
+    guid: 0687a7fd2d4bb944e8a52165f204dbb0
+  - enabled: 1
+    path: Assets/RoomScenes/RatvadersDream.unity
+    guid: 02f13a287b1b4994ea28f608f09ab4d7
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

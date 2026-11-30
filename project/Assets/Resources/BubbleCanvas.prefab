@@ -1,0 +1,216 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 224: {fileID: 22479954}
+  - 223: {fileID: 22309266}
+  - 114: {fileID: 11405782}
+  - 114: {fileID: 11461526}
+  m_Layer: 5
+  m_Name: BubbleCanvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &22479954
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
+--- !u!223 &22309266
+Canvas:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+--- !u!114 &11405782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &11461526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -411110229, guid: 06dd3d5416bf43ea368cc39ff96e6d5a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  bubblePrefab: {fileID: 147589, guid: a8ccafe7d25cee7469209d1422aeaae6, type: 2}
+  digitalBubblePrefab: {fileID: 147589, guid: 4c41303eb06580c458b30bce2838d64a, type: 2}
+  bubbleColorsForCharacters:
+  - characterName: Sebastian
+    bubbleTextColor: {r: 0.86764705, g: 0.44878295, b: 0, a: 1}
+  - characterName: Pixie
+    bubbleTextColor: {r: 0, g: 0.63235295, b: 0.63235295, a: 1}
+  - characterName: Bob
+    bubbleTextColor: {r: 0.5261157, g: 0, b: 0.6102941, a: 1}
+  - characterName: Bouncer
+    bubbleTextColor: {r: 0.24524224, g: 0.19679931, b: 0.25735295, a: 1}
+  - characterName: Lars
+    bubbleTextColor: {r: 0.2, g: 0.15686275, b: 0.13333334, a: 1}
+  - characterName: Urban
+    bubbleTextColor: {r: 0.18431373, g: 0.28235295, b: 0.3372549, a: 1}
+  - characterName: Receptionist
+    bubbleTextColor: {r: 0.16470589, g: 0.2509804, b: 0.007843138, a: 1}
+  - characterName: Araki
+    bubbleTextColor: {r: 0, g: 0.4745098, b: 0.2, a: 1}
+  - characterName: Nini
+    bubbleTextColor: {r: 0.18431373, g: 0.09411765, b: 0.13333334, a: 1}
+  - characterName: Elsa
+    bubbleTextColor: {r: 0.03137255, g: 0.13725491, b: 0.28627452, a: 1}
+  - characterName: Kafka
+    bubbleTextColor: {r: 0.15686275, g: 0.023529412, b: 0.09803922, a: 1}
+  - characterName: Skurk
+    bubbleTextColor: {r: 0.05882353, g: 0.047058824, b: 0.08627451, a: 1}
+  - characterName: Zarah
+    bubbleTextColor: {r: 0.09019608, g: 0.03137255, b: 0.13725491, a: 1}
+  - characterName: Wallenstam
+    bubbleTextColor: {r: 0.64705884, g: 0.26666668, b: 0.13725491, a: 1}
+  - characterName: Panda5
+    bubbleTextColor: {r: 0.105882354, g: 0.12156863, b: 0.14509805, a: 1}
+  - characterName: Panda4
+    bubbleTextColor: {r: 0.6862745, g: 0.5294118, b: 0.07450981, a: 1}
+  - characterName: Monad
+    bubbleTextColor: {r: 0.40392157, g: 0.1882353, b: 0.3254902, a: 1}
+  - characterName: Petra
+    bubbleTextColor: {r: 0.24313726, g: 0.023529412, b: 0.101960786, a: 1}
+  - characterName: Panda3
+    bubbleTextColor: {r: 0.02745098, g: 0.14901961, b: 0.16862746, a: 1}
+  - characterName: Amanda
+    bubbleTextColor: {r: 0.37254903, g: 0.015686275, b: 0.07450981, a: 1}
+  - characterName: Emma
+    bubbleTextColor: {r: 0.09803922, g: 0.23137255, b: 0.57254905, a: 1}
+  - characterName: Gunnar
+    bubbleTextColor: {r: 0.17254902, g: 0.20392157, b: 0.11372549, a: 1}
+  - characterName: TouristOfficeGal
+    bubbleTextColor: {r: 0.36862746, g: 0.1254902, b: 0.05882353, a: 1}
+  - characterName: Yulian
+    bubbleTextColor: {r: 0.29411766, g: 0.101960786, b: 0.12941177, a: 1}
+  - characterName: Frank
+    bubbleTextColor: {r: 0.28627452, g: 0.19607843, b: 0.05882353, a: 1}
+  - characterName: Ivan
+    bubbleTextColor: {r: 0.13333334, g: 0.30588236, b: 0.039215688, a: 1}
+  - characterName: Babcia
+    bubbleTextColor: {r: 0.08385596, g: 0.27230313, b: 0.3455882, a: 1}
+  - characterName: Bob
+    bubbleTextColor: {r: 0.07058824, g: 0.30588236, b: 0.35686275, a: 1}
+  - characterName: Felix
+    bubbleTextColor: {r: 0.75686276, g: 0.26666668, b: 0, a: 1}
+  - characterName: WellspringRepresentant
+    bubbleTextColor: {r: 0.19852942, g: 0.19069973, b: 0.112402685, a: 1}
+  - characterName: Dave
+    bubbleTextColor: {r: 0.11372549, g: 0.14117648, b: 0.07450981, a: 1}
+  - characterName: Fib
+    bubbleTextColor: {r: 0.050980393, g: 0.2509804, b: 0.22352941, a: 1}
+  - characterName: Dorian
+    bubbleTextColor: {r: 0.33333334, g: 0.16862746, b: 0.42745098, a: 1}
+  - characterName: Michail
+    bubbleTextColor: {r: 0.015686275, g: 0.47058824, b: 0.015686275, a: 1}
+  - characterName: Chuck
+    bubbleTextColor: {r: 0.40392157, g: 0.03529412, b: 0.23529412, a: 1}
+  - characterName: Roby
+    bubbleTextColor: {r: 0.3137255, g: 0.03137255, b: 0.13333334, a: 1}
+  - characterName: Hank
+    bubbleTextColor: {r: 0.30980393, g: 0.11372549, b: 0.047058824, a: 1}
+  - characterName: George
+    bubbleTextColor: {r: 0.5568628, g: 0.23921569, b: 0.105882354, a: 1}
+  - characterName: Mother
+    bubbleTextColor: {r: 0.16862746, g: 0.15294118, b: 0.023529412, a: 1}
+  - characterName: Father
+    bubbleTextColor: {r: 0.30588236, g: 0.23529412, b: 0, a: 1}
+  - characterName: CityHallGuard
+    bubbleTextColor: {r: 0, g: 0.07058824, b: 0.21176471, a: 1}
+  - characterName: Siri
+    bubbleTextColor: {r: 0.09803922, g: 0.1764706, b: 0.011764706, a: 1}
+  - characterName: Bernd
+    bubbleTextColor: {r: 0.0627451, g: 0.16078432, b: 0.32941177, a: 1}
+  - characterName: Driver
+    bubbleTextColor: {r: 0.58431375, g: 0.1882353, b: 0, a: 1}
+  - characterName: Work
+    bubbleTextColor: {r: 0.58431375, g: 0.1882353, b: 0, a: 1}
+  - characterName: Jorgen
+    bubbleTextColor: {r: 0.58431375, g: 0.1882353, b: 0, a: 1}
+  - characterName: Mats
+    bubbleTextColor: {r: 0.58431375, g: 0.1882353, b: 0, a: 1}
+  - characterName: Glenn
+    bubbleTextColor: {r: 0.58431375, g: 0.1882353, b: 0, a: 1}
+  - characterName: Harry
+    bubbleTextColor: {r: 0.58431375, g: 0.1882353, b: 0, a: 1}
+  - characterName: Typer1
+    bubbleTextColor: {r: 0.019607844, g: 0.0627451, b: 0.1882353, a: 1}
+  - characterName: Typer2
+    bubbleTextColor: {r: 0.019607844, g: 0.0627451, b: 0.1882353, a: 1}
+  - characterName: Typer3
+    bubbleTextColor: {r: 0.019607844, g: 0.0627451, b: 0.1882353, a: 1}
+  - characterName: Typer4
+    bubbleTextColor: {r: 0.019607844, g: 0.0627451, b: 0.1882353, a: 1}
+  - characterName: Typer5
+    bubbleTextColor: {r: 0.019607844, g: 0.0627451, b: 0.1882353, a: 1}
+  - characterName: CasinoBartender
+    bubbleTextColor: {r: 0.09019608, g: 0.03137255, b: 0.13725491, a: 1}
+  - characterName: CasinoGuard1
+    bubbleTextColor: {r: 0.09019608, g: 0.03137255, b: 0.13725491, a: 1}
+  - characterName: CasinoGuard2
+    bubbleTextColor: {r: 0.09019608, g: 0.03137255, b: 0.13725491, a: 1}
+  - characterName: Albert
+    bubbleTextColor: {r: 0.09019608, g: 0.03137255, b: 0.13725491, a: 1}
+  - characterName: Bower
+    bubbleTextColor: {r: 0.2647059, g: 0.26003015, b: 0.22772492, a: 1}
+  - characterName:
+    bubbleTextColor: {r: 0.12156863, g: 0.11764706, b: 0.078431375, a: 1}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

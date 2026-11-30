@@ -1,0 +1,5006 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: IdleHoldDrink
+  m_AnimationType: 3
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0, y: -0, z: -0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 0, y: -0, z: -0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/SpineMiddle/SpineTop/RCollar/RShoulder/RElbow/RWrist/RHand/RHandPoint
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0, y: -0, z: -0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 0, y: -0, z: -0, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/SpineMiddle/SpineTop/Head/HeadTop
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.0056374185, y: 0.0022206316, z: -0.0021661841, w: 0.9999793}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: -0.0056374185, y: 0.0022206316, z: -0.0021661841, w: 0.9999793}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -5.89806E-17, y: -2.0816682E-17, z: -6.7224E-41, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: -5.89806E-17, y: -2.0816682E-17, z: -6.7224E-41, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1/Bag2
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -5.551115E-17, y: 2.7755576E-17, z: -1.0408341E-17, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: -5.551115E-17, y: 2.7755576E-17, z: -1.0408341E-17, w: 1}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1/Bag2/BagEnd
+  m_CompressedRotationCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0.061175596, y: -0.0894417, z: 0.0011800638}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 0.061175596, y: -0.0894417, z: 0.0011800638}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/SpineMiddle/SpineTop/RCollar/RShoulder/RElbow/RWrist/RHand/RHandPoint
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -7.806256E-18, y: 0.48472518, z: 0.016858678}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: -7.806256E-18, y: 0.48472518, z: 0.016858678}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/SpineMiddle/SpineTop/Head/HeadTop
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0.20316426, y: 0.47299206, z: -0.24684116}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 0.20316426, y: 0.47299206, z: -0.24684116}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 0.11422891, y: 0.020708581, z: -0.24061787}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 0.11422891, y: 0.020708581, z: -0.24061787}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1/Bag2
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.027094336, y: -0.16872668, z: -0.09080994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: -0.027094336, y: -0.16872668, z: -0.09080994}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1/Bag2/BagEnd
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/SpineMiddle/SpineTop/RCollar/RShoulder/RElbow/RWrist/RHand/RHandPoint
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/SpineMiddle/SpineTop/Head/HeadTop
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1/Bag2
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      - time: 3.966667
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: Pelvis/Bag1/Bag2/BagEnd
+  m_FloatCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.0061466787
+        inSlope: 0
+        outSlope: -0.00086389476
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.0053723343
+        inSlope: -0.00087241724
+        outSlope: -0.00087241724
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.004880718
+        inSlope: -0.00029402346
+        outSlope: -0.00029402348
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.004999745
+        inSlope: 0.00069494435
+        outSlope: 0.0006949443
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.0058610947
+        inSlope: 0.0011122656
+        outSlope: 0.0011122656
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.006156166
+        inSlope: -0.00053832994
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RootT.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.0452704
+        inSlope: 0
+        outSlope: 0.007332265
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.037983313
+        inSlope: 0.009329848
+        outSlope: 0.00932985
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.031974737
+        inSlope: 0.0042495173
+        outSlope: 0.0042495173
+        tangentMode: 1
+      - time: 2.4166667
+        value: -0.033315327
+        inSlope: -0.008885161
+        outSlope: -0.008885161
+        tangentMode: 1
+      - time: 3.2333336
+        value: -0.042648718
+        inSlope: -0.010571711
+        outSlope: -0.010571714
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.045370933
+        inSlope: 0.005756135
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RootT.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.036783163
+        inSlope: 0
+        outSlope: 0.0035478917
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.03333202
+        inSlope: 0.0043147844
+        outSlope: 0.0043147844
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.030612879
+        inSlope: 0.0018797844
+        outSlope: 0.0018797833
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.031391878
+        inSlope: -0.004207161
+        outSlope: -0.004207161
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.03569562
+        inSlope: -0.0047763493
+        outSlope: -0.0047763484
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.03682788
+        inSlope: 0.0025530746
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RootQ.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.07826527
+        inSlope: 0
+        outSlope: 0.014629214
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.06353926
+        inSlope: 0.019095331
+        outSlope: 0.019095335
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.051094715
+        inSlope: 0.008906507
+        outSlope: 0.008906507
+        tangentMode: 1
+      - time: 2.3500001
+        value: -0.052860852
+        inSlope: -0.017074289
+        outSlope: -0.017074289
+        tangentMode: 1
+      - time: 3.1833334
+        value: -0.07259089
+        inSlope: -0.0225825
+        outSlope: -0.022582497
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.078503
+        inSlope: 0.013677102
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RootQ.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.010365072
+        inSlope: 0
+        outSlope: 0.0015935114
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.011760396
+        inSlope: 0.0015285816
+        outSlope: 0.0015285811
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.012602644
+        inSlope: 0.0004950634
+        outSlope: 0.0004950636
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.012361801
+        inSlope: -0.001319257
+        outSlope: -0.001319257
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.010737833
+        inSlope: -0.0020443199
+        outSlope: -0.00204432
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.010339136
+        inSlope: 0.0014901814
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RootQ.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.15137996
+        inSlope: 0
+        outSlope: -0.0016137956
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.15251407
+        inSlope: -0.0008323796
+        outSlope: -0.0008323797
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.15272059
+        inSlope: 8.806579E-05
+        outSlope: 8.806595E-05
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.15270154
+        inSlope: 0.0002257528
+        outSlope: 0.00022575281
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.15167336
+        inSlope: 0.001877995
+        outSlope: 0.0018779951
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.1513505
+        inSlope: -0.0016956422
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftFootT.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.07564375
+        inSlope: 0
+        outSlope: -0.004335791
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.08020139
+        inSlope: -0.0061664064
+        outSlope: -0.0061664046
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.0843464
+        inSlope: -0.0030507918
+        outSlope: -0.003050792
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.08296511
+        inSlope: 0.007054215
+        outSlope: 0.007054216
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.076595366
+        inSlope: 0.006118125
+        outSlope: 0.0061181244
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.07556703
+        inSlope: -0.0044255205
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftFootT.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.39589372
+        inSlope: 0
+        outSlope: 0.0067591663
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.38905805
+        inSlope: 0.008915671
+        outSlope: 0.008915671
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.38321742
+        inSlope: 0.0041985568
+        outSlope: 0.004198555
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.38513324
+        inSlope: -0.009850868
+        outSlope: -0.009850869
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.39440522
+        inSlope: -0.0093448255
+        outSlope: -0.0093448255
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.39601162
+        inSlope: 0.006797518
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftFootQ.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.44774127
+        inSlope: 0
+        outSlope: -0.009802579
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.43781656
+        inSlope: -0.012932733
+        outSlope: -0.01293273
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.42935446
+        inSlope: -0.0060823606
+        outSlope: -0.0060823616
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.43202165
+        inSlope: 0.013897429
+        outSlope: 0.013897432
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.44523174
+        inSlope: 0.013522818
+        outSlope: 0.013522817
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.44789296
+        inSlope: -0.008719639
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftFootQ.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.5592221
+        inSlope: 0
+        outSlope: -0.008558035
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.5675949
+        inSlope: -0.0105267875
+        outSlope: -0.010526787
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.5742804
+        inSlope: -0.004661683
+        outSlope: -0.004661684
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.572208
+        inSlope: 0.010887991
+        outSlope: 0.010887991
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.56136745
+        inSlope: 0.011599671
+        outSlope: 0.011599671
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.5590883
+        inSlope: -0.007690838
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftFootQ.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.57451415
+        inSlope: 0
+        outSlope: 0.003966093
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.57860744
+        inSlope: 0.005459195
+        outSlope: 0.0054591945
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.58223796
+        inSlope: 0.0026518132
+        outSlope: 0.0026518132
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.5810401
+        inSlope: -0.0061422647
+        outSlope: -0.006142264
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.57539517
+        inSlope: -0.005553967
+        outSlope: -0.0055539664
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.57444483
+        inSlope: 0.0039954893
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftFootQ.w
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.08454657
+        inSlope: 0
+        outSlope: -0.0013665854
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.08354949
+        inSlope: -0.00079393486
+        outSlope: -0.0007939346
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.08330068
+        inSlope: 8.940604E-06
+        outSlope: 8.940705E-06
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.083349116
+        inSlope: 0.00034533482
+        outSlope: 0.00034533476
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.08430452
+        inSlope: 0.0016184906
+        outSlope: 0.0016184911
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.08457233
+        inSlope: -0.0014832461
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightFootT.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.08444198
+        inSlope: 0
+        outSlope: 0.0025740264
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.08202956
+        inSlope: 0.002885389
+        outSlope: 0.0028853891
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.08027994
+        inSlope: 0.0011618447
+        outSlope: 0.0011618447
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.08078055
+        inSlope: -0.0027097045
+        outSlope: -0.0027097042
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.08372023
+        inSlope: -0.0034119943
+        outSlope: -0.0034119966
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.08447798
+        inSlope: 0.0020608346
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightFootT.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.6067546
+        inSlope: 0
+        outSlope: 0.004352331
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.6023858
+        inSlope: 0.0056469496
+        outSlope: 0.0056469496
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.59871227
+        inSlope: 0.0026249916
+        outSlope: 0.0026249911
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.59991425
+        inSlope: -0.0061905445
+        outSlope: -0.0061905445
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.6057993
+        inSlope: -0.0059902715
+        outSlope: -0.0059902724
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.6068304
+        inSlope: 0.0043703066
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightFootQ.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.6467478
+        inSlope: 0
+        outSlope: -0.0050926204
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.6414663
+        inSlope: -0.0070506395
+        outSlope: -0.00705064
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.6367653
+        inSlope: -0.0034385954
+        outSlope: -0.0034385952
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.63826215
+        inSlope: 0.007756956
+        outSlope: 0.007756956
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.6454245
+        inSlope: 0.0071150125
+        outSlope: 0.007115013
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.6468261
+        inSlope: -0.0044977325
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightFootQ.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.30809435
+        inSlope: 0
+        outSlope: -0.01197338
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.31995046
+        inSlope: -0.015114263
+        outSlope: -0.015114263
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.32965645
+        inSlope: -0.0068432163
+        outSlope: -0.006843216
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.32662845
+        inSlope: 0.01585634
+        outSlope: 0.01585634
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.31111977
+        inSlope: 0.01633467
+        outSlope: 0.016334668
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.30790776
+        inSlope: -0.010723413
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightFootQ.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.3444471
+        inSlope: 0
+        outSlope: 0.006526708
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.35111806
+        inSlope: 0.008791395
+        outSlope: 0.008791395
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.35693154
+        inSlope: 0.0042191204
+        outSlope: 0.0042191185
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.3550183
+        inSlope: -0.009820471
+        outSlope: -0.009820471
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.34588864
+        inSlope: -0.009073027
+        outSlope: -0.009073027
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.34433356
+        inSlope: 0.006546401
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightFootQ.w
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.2681187
+        inSlope: 0
+        outSlope: -0.0066322084
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.2741634
+        inSlope: -0.0069987834
+        outSlope: -0.006998784
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.27826136
+        inSlope: -0.0026026384
+        outSlope: -0.0026026391
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.27707404
+        inSlope: 0.0064292625
+        outSlope: 0.006429261
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.26978058
+        inSlope: 0.008688581
+        outSlope: 0.008688577
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.26801577
+        inSlope: -0.005907829
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHandT.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.08073873
+        inSlope: 0
+        outSlope: 0.0012271105
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.07969519
+        inSlope: 0.0011014949
+        outSlope: 0.0011014949
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.07912178
+        inSlope: 0.00030890128
+        outSlope: 0.00030890136
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.07927968
+        inSlope: -0.0008873651
+        outSlope: -0.00088736496
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.08044858
+        inSlope: -0.0015268488
+        outSlope: -0.0015268489
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.08075798
+        inSlope: 0.001104765
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHandT.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.023298057
+        inSlope: 0
+        outSlope: -0.012182145
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.035732344
+        inSlope: -0.016336003
+        outSlope: -0.016336009
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.04647644
+        inSlope: -0.007755165
+        outSlope: -0.007755168
+        tangentMode: 1
+      - time: 2.3666668
+        value: -0.044743184
+        inSlope: 0.015065872
+        outSlope: 0.015065871
+        tangentMode: 1
+      - time: 3.1833334
+        value: -0.028308315
+        inSlope: 0.01890985
+        outSlope: 0.01890985
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.023114488
+        inSlope: -0.0105421115
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHandT.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.14554265
+        inSlope: 0
+        outSlope: 0.005038976
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.15057878
+        inSlope: 0.006502576
+        outSlope: 0.006502575
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.15481278
+        inSlope: 0.003035369
+        outSlope: 0.0030353693
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.1535837
+        inSlope: -0.0065834876
+        outSlope: -0.0065834885
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.14717112
+        inSlope: -0.0068597565
+        outSlope: -0.006859756
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.14548337
+        inSlope: 0.0033773356
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHandQ.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.25847095
+        inSlope: 0
+        outSlope: -0.006653666
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.26498413
+        inSlope: -0.008193262
+        outSlope: -0.008193262
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.27017352
+        inSlope: -0.0036048922
+        outSlope: -0.0036048922
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.2686065
+        inSlope: 0.008313067
+        outSlope: 0.008313067
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.26026815
+        inSlope: 0.009013125
+        outSlope: 0.009013125
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.25837365
+        inSlope: -0.005581324
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHandQ.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.6810016
+        inSlope: 0
+        outSlope: -0.0046563144
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.6759376
+        inSlope: -0.0070792497
+        outSlope: -0.00707925
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.6710468
+        inSlope: -0.003696087
+        outSlope: -0.0036960875
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.6726245
+        inSlope: 0.008118161
+        outSlope: 0.00811816
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.6797293
+        inSlope: 0.0066572493
+        outSlope: 0.0066572493
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.6810701
+        inSlope: -0.0039357883
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHandQ.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.66951233
+        inSlope: 0
+        outSlope: -0.0010693073
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.67098266
+        inSlope: -0.002431872
+        outSlope: -0.0024318718
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.672856
+        inSlope: -0.0015431653
+        outSlope: -0.0015431657
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.6721895
+        inSlope: 0.0033026962
+        outSlope: 0.0033026966
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.669753
+        inSlope: 0.0017470126
+        outSlope: 0.0017470138
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.66949314
+        inSlope: -0.0011117646
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHandQ.w
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.21395355
+        inSlope: 0
+        outSlope: -0.0053662057
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.208494
+        inSlope: -0.007156586
+        outSlope: -0.0071565877
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.20377865
+        inSlope: -0.0034122232
+        outSlope: -0.0034122202
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.20404683
+        inSlope: 0.0034958157
+        outSlope: 0.0034958157
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.2084818
+        inSlope: 0.0069786645
+        outSlope: 0.0069786673
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.21381393
+        inSlope: 0.008369855
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHandT.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.05512071
+        inSlope: 0
+        outSlope: 0.0031453369
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.058535513
+        inSlope: 0.0047579072
+        outSlope: 0.004757908
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.06180625
+        inSlope: 0.0024620476
+        outSlope: 0.0024620467
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.061094582
+        inSlope: -0.0042931046
+        outSlope: -0.0042931032
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.056930784
+        inSlope: -0.004609829
+        outSlope: -0.0046098274
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.055121683
+        inSlope: -0.000133334
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHandT.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.15285337
+        inSlope: 0
+        outSlope: 0.0076720114
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.16059756
+        inSlope: 0.010053376
+        outSlope: 0.010053376
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.16715606
+        inSlope: 0.0046952106
+        outSlope: 0.0046952115
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.16629897
+        inSlope: -0.006524928
+        outSlope: -0.006524927
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.15898724
+        inSlope: -0.009938485
+        outSlope: -0.009938488
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.15296622
+        inSlope: -0.006839821
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHandT.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.34930688
+        inSlope: 0
+        outSlope: -0.010948776
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.35975254
+        inSlope: -0.012775376
+        outSlope: -0.012775374
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.3676494
+        inSlope: -0.0053483313
+        outSlope: -0.00534833
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.3661358
+        inSlope: 0.00947089
+        outSlope: 0.009470889
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.35558808
+        inSlope: 0.013595236
+        outSlope: 0.013595236
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.34934306
+        inSlope: 0.0023922124
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHandQ.x
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.5069566
+        inSlope: 0
+        outSlope: -0.008690357
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.51587236
+        inSlope: -0.011808888
+        outSlope: -0.011808883
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.5237011
+        inSlope: -0.005698805
+        outSlope: -0.0056988057
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.5220674
+        inSlope: 0.009977824
+        outSlope: 0.009977827
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.5119269
+        inSlope: 0.011871468
+        outSlope: 0.011871468
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.50697136
+        inSlope: 0.0010739804
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHandQ.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.6108945
+        inSlope: 0
+        outSlope: 0.002878904
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.6078471
+        inSlope: 0.004157428
+        outSlope: 0.004157428
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.6050299
+        inSlope: 0.0020957019
+        outSlope: 0.0020957012
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.60696566
+        inSlope: -0.008266576
+        outSlope: -0.008266576
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.6136245
+        inSlope: -0.0044918084
+        outSlope: -0.00449181
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.6111293
+        inSlope: 0.0137883155
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHandQ.z
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.49778244
+        inSlope: 0
+        outSlope: -0.012996196
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.48474285
+        inSlope: -0.016835349
+        outSlope: -0.016835349
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.47382465
+        inSlope: -0.007773053
+        outSlope: -0.007773049
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.47432345
+        inSlope: 0.0077113584
+        outSlope: 0.0077113584
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.48471934
+        inSlope: 0.016822832
+        outSlope: 0.016822832
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.4974538
+        inSlope: 0.0197097
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHandQ.w
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.075941026
+        inSlope: 0
+        outSlope: 0.0040090084
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.071916744
+        inSlope: 0.005208185
+        outSlope: 0.0052081845
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.068529375
+        inSlope: 0.0024153308
+        outSlope: 0.0024153315
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.06958648
+        inSlope: -0.0055304966
+        outSlope: -0.0055304966
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.07489622
+        inSlope: -0.0055059087
+        outSlope: -0.0055059097
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.076001935
+        inSlope: 0.0034991212
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Spine Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.029338147
+        inSlope: 0
+        outSlope: -0.0062931324
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.03567094
+        inSlope: -0.008215725
+        outSlope: -0.008215725
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.041022494
+        inSlope: -0.003828185
+        outSlope: -0.0038281865
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.039350174
+        inSlope: 0.008744569
+        outSlope: 0.008744569
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.03097965
+        inSlope: 0.008645721
+        outSlope: 0.008645718
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.029242665
+        inSlope: -0.0054849493
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Spine Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.019887032
+        inSlope: 0
+        outSlope: 0.0016047432
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.018267807
+        inSlope: 0.0020885488
+        outSlope: 0.0020885488
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.016914379
+        inSlope: 0.0009596734
+        outSlope: 0.00095967297
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.017335773
+        inSlope: -0.0022050573
+        outSlope: -0.0022050573
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.019465698
+        inSlope: -0.0022218777
+        outSlope: -0.002221877
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.01991169
+        inSlope: 0.0014164792
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Spine Twist Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.09362539
+        inSlope: 0
+        outSlope: 0.029833762
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.063593954
+        inSlope: 0.038930066
+        outSlope: 0.038930066
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.038236056
+        inSlope: 0.018141128
+        outSlope: 0.018141137
+        tangentMode: 1
+      - time: 2.25
+        value: -0.038667213
+        inSlope: -0.02667742
+        outSlope: -0.026677415
+        tangentMode: 1
+      - time: 3.0666668
+        value: -0.07589385
+        inSlope: -0.04974365
+        outSlope: -0.049743626
+        tangentMode: 1
+      - time: 3.9
+        value: -0.09559336
+        inSlope: 0.017794551
+        outSlope: 0.01779455
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.09408537
+        inSlope: 0.026771083
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Chest Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.065616496
+        inSlope: 0
+        outSlope: -0.0067766006
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.058839086
+        inSlope: -0.008758762
+        outSlope: -0.008758762
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.053162217
+        inSlope: -0.0040388536
+        outSlope: -0.0040388517
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.054931436
+        inSlope: 0.0092614535
+        outSlope: 0.0092614535
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.0638532
+        inSlope: 0.0092800055
+        outSlope: 0.0092800055
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.06571923
+        inSlope: -0.0059014065
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Chest Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.029302124
+        inSlope: 0
+        outSlope: -0.00053174794
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.029787373
+        inSlope: -0.00056577905
+        outSlope: -0.000565779
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.030114619
+        inSlope: -0.0002016688
+        outSlope: -0.0002016688
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.030020533
+        inSlope: 0.0005088938
+        outSlope: 0.00050889375
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.029437978
+        inSlope: 0.0007003925
+        outSlope: 0.0007003925
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.029294107
+        inSlope: -0.00046005019
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Chest Twist Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.08595626
+        inSlope: 0
+        outSlope: 0.012869685
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.07276617
+        inSlope: 0.017405542
+        outSlope: 0.017405542
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.061268378
+        inSlope: 0.00833207
+        outSlope: 0.008332066
+        tangentMode: 1
+      - time: 2.4
+        value: -0.06369116
+        inSlope: -0.017158557
+        outSlope: -0.017158555
+        tangentMode: 1
+      - time: 3.216667
+        value: -0.0813404
+        inSlope: -0.0193839
+        outSlope: -0.019383896
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.08615168
+        inSlope: 0.01122664
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Head Nod Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.090498
+        inSlope: 0
+        outSlope: 0.024899838
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.11602327
+        inSlope: 0.03370445
+        outSlope: 0.03370445
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.13831617
+        inSlope: 0.016193846
+        outSlope: 0.016193852
+        tangentMode: 1
+      - time: 2.4333334
+        value: 0.13247314
+        inSlope: -0.035028793
+        outSlope: -0.03502879
+        tangentMode: 1
+      - time: 3.2500002
+        value: 0.09820315
+        inSlope: -0.03608872
+        outSlope: -0.03608871
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.09011955
+        inSlope: 0.021743296
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Head Tilt Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.56932503
+        inSlope: 0
+        outSlope: -0.04924893
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.5199549
+        inSlope: -0.06377047
+        outSlope: -0.06377047
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.4785452
+        inSlope: -0.029529355
+        outSlope: -0.029529361
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.49145433
+        inSlope: 0.0675524
+        outSlope: 0.067552395
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.55649215
+        inSlope: 0.067555994
+        outSlope: 0.06755597
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.570073
+        inSlope: -0.042966485
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Head Turn Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.49651
+        inSlope: 0
+        outSlope: 0.009062289
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.50776243
+        inSlope: 0.01733424
+        outSlope: 0.01733424
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.52068174
+        inSlope: 0.010446317
+        outSlope: 0.010446319
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.5162855
+        inSlope: -0.022106793
+        outSlope: -0.022106787
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.49900463
+        inSlope: -0.013877758
+        outSlope: -0.0138777625
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.49637273
+        inSlope: 0.007905765
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Upper Leg Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.02852299
+        inSlope: 0
+        outSlope: 0.0043214858
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.03175172
+        inSlope: 0.0026429847
+        outSlope: 0.002642984
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.03249527
+        inSlope: -0.00022530572
+        outSlope: -0.00022530578
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.032485127
+        inSlope: -0.00060673873
+        outSlope: -0.0006067386
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.029577384
+        inSlope: -0.00519712
+        outSlope: -0.0051971204
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.028458029
+        inSlope: 0.0037219063
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Upper Leg In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.028039461
+        inSlope: 0
+        outSlope: 0.04214063
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.06940908
+        inSlope: 0.052278966
+        outSlope: 0.052278984
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.10254604
+        inSlope: 0.022955934
+        outSlope: 0.022955932
+        tangentMode: 1
+      - time: 2.3500001
+        value: 0.098104484
+        inSlope: -0.04377481
+        outSlope: -0.04377481
+        tangentMode: 1
+      - time: 3.1833334
+        value: 0.045027453
+        inSlope: -0.0634978
+        outSlope: -0.06349778
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.027372023
+        inSlope: 0.038382776
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Upper Leg Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.8636052
+        inSlope: 0
+        outSlope: 0.004452467
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.8700226
+        inSlope: 0.010854016
+        outSlope: 0.010854016
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.8787136
+        inSlope: 0.0074637006
+        outSlope: 0.007463701
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.8756336
+        inSlope: -0.015200987
+        outSlope: -0.015200987
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.8648787
+        inSlope: -0.007358202
+        outSlope: -0.0073582004
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.8635386
+        inSlope: 0.0038413152
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Lower Leg Stretch
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.16138029
+        inSlope: 0
+        outSlope: -0.0017818807
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.16061682
+        inSlope: 0.00037908592
+        outSlope: 0.0003790859
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.16178705
+        inSlope: 0.0015878696
+        outSlope: 0.0015878693
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.16120838
+        inSlope: -0.0025042915
+        outSlope: -0.0025042915
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.16097756
+        inSlope: 0.0017894821
+        outSlope: 0.0017894822
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.16140692
+        inSlope: -0.0015206789
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Lower Leg Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.0557832
+        inSlope: 0
+        outSlope: -0.009626671
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.06394788
+        inSlope: -0.008531445
+        outSlope: -0.008531445
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.06819649
+        inSlope: -0.002026188
+        outSlope: -0.0020261873
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.067163706
+        inSlope: 0.0061281826
+        outSlope: 0.0061281826
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.058205087
+        inSlope: 0.012241166
+        outSlope: 0.012241166
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.055636127
+        inSlope: -0.008434097
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Foot Up-Down
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.0125543475
+        inSlope: 0
+        outSlope: -0.009476076
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.0030180588
+        inSlope: -0.012379312
+        outSlope: -0.012379307
+        tangentMode: 1
+      - time: 1.0666667
+        value: 2.1709197E-05
+        inSlope: -0.0114209335
+        outSlope: -0.0114209335
+        tangentMode: 1
+      - time: 1.8833334
+        value: -0.0060799764
+        inSlope: -0.0018491611
+        outSlope: -0.0018491613
+        tangentMode: 1
+      - time: 2.1833334
+        value: -0.0054707555
+        inSlope: 0.0067244302
+        outSlope: 0.0067244302
+        tangentMode: 1
+      - time: 2.6333334
+        value: -0.0001365009
+        inSlope: 0.01550576
+        outSlope: 0.015505757
+        tangentMode: 1
+      - time: 2.65
+        value: 0.00012422116
+        inSlope: 0.015684951
+        outSlope: 0.015684951
+        tangentMode: 1
+      - time: 3.466667
+        value: 0.012135483
+        inSlope: 0.009139412
+        outSlope: 0.009139413
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.012698032
+        inSlope: -0.008260689
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Foot Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.5864349
+        inSlope: 0
+        outSlope: -0.019294022
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.56823045
+        inSlope: -0.022138974
+        outSlope: -0.022138974
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.5545231
+        inSlope: -0.009344823
+        outSlope: -0.0093448255
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.5586599
+        inSlope: 0.021976253
+        outSlope: 0.021976253
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.5814833
+        inSlope: 0.025647298
+        outSlope: 0.025647307
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.5867286
+        inSlope: -0.016856857
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Upper Leg Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.035404276
+        inSlope: 0
+        outSlope: 0.003263801
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.032539
+        inSlope: 0.0033038142
+        outSlope: 0.0033038142
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.030503329
+        inSlope: 0.0014280543
+        outSlope: 0.0014280542
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.03112191
+        inSlope: -0.0032363671
+        outSlope: -0.0032363676
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.034584176
+        inSlope: -0.0041170833
+        outSlope: -0.004117083
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.035455085
+        inSlope: 0.002912816
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Upper Leg In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.3944297
+        inSlope: 0
+        outSlope: -0.031644702
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.36170566
+        inSlope: -0.043393716
+        outSlope: -0.043393712
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.33305076
+        inSlope: -0.02072097
+        outSlope: -0.020720977
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.34207785
+        inSlope: 0.047062095
+        outSlope: 0.047062084
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.3861117
+        inSlope: 0.044193916
+        outSlope: 0.044193905
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.3949084
+        inSlope: -0.027510166
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Upper Leg Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.9178061
+        inSlope: 0
+        outSlope: -0.0108397
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.90818894
+        inSlope: -0.01099528
+        outSlope: -0.010995279
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.9016684
+        inSlope: -0.0042647165
+        outSlope: -0.0042647165
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.9035786
+        inSlope: 0.010267508
+        outSlope: 0.010267505
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.9150695
+        inSlope: 0.013922466
+        outSlope: 0.013922466
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.91797155
+        inSlope: -0.009491844
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Lower Leg Stretch
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.20938179
+        inSlope: 0
+        outSlope: -0.006718933
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.20346868
+        inSlope: -0.0067341393
+        outSlope: -0.0067341393
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.19944568
+        inSlope: -0.0026795296
+        outSlope: -0.0026795294
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.20063339
+        inSlope: 0.0063175024
+        outSlope: 0.0063175024
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.20768867
+        inSlope: 0.008557154
+        outSlope: 0.008557149
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.20948617
+        inSlope: -0.0059847157
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Lower Leg Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.038018264
+        inSlope: 0
+        outSlope: -0.013170763
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.050078765
+        inSlope: -0.014263222
+        outSlope: -0.014263219
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.058757436
+        inSlope: -0.005822076
+        outSlope: -0.0058220755
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.056167398
+        inSlope: 0.013809363
+        outSlope: 0.013809366
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.041370973
+        inSlope: 0.01720494
+        outSlope: 0.017204935
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.037817527
+        inSlope: -0.011518324
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Foot Up-Down
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.04823703
+        inSlope: 0
+        outSlope: 0.0003122538
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.048313376
+        inSlope: -0.0002626332
+        outSlope: -0.00026263323
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.04792969
+        inSlope: -0.0004360828
+        outSlope: -0.0004360829
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.048095156
+        inSlope: 0.0007712476
+        outSlope: 0.00077124755
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.048310023
+        inSlope: -0.00030487805
+        outSlope: -0.00030487805
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.048231114
+        inSlope: 0.00033740542
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Foot Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -1.3233471
+        inSlope: 0
+        outSlope: -0.0015449523
+        tangentMode: 1
+      - time: 0.8166667
+        value: -1.326776
+        inSlope: -0.006930834
+        outSlope: -0.0069308346
+        tangentMode: 1
+      - time: 1.6333334
+        value: -1.3326775
+        inSlope: -0.005189184
+        outSlope: -0.005189185
+        tangentMode: 1
+      - time: 2.4666667
+        value: -1.3305365
+        inSlope: 0.010510696
+        outSlope: 0.010510693
+        tangentMode: 1
+      - time: 3.2833335
+        value: -1.3238655
+        inSlope: 0.0033831613
+        outSlope: 0.003383163
+        tangentMode: 1
+      - time: 3.9666667
+        value: -1.3233247
+        inSlope: -0.0013033616
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Shoulder Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.03973139
+        inSlope: 0
+        outSlope: 0.16984662
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.21058935
+        inSlope: 0.22139108
+        outSlope: 0.22139108
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.35472584
+        inSlope: 0.103055015
+        outSlope: 0.10305504
+        tangentMode: 1
+      - time: 2.3000002
+        value: 0.3441254
+        inSlope: -0.17406482
+        outSlope: -0.1740648
+        tangentMode: 1
+      - time: 3.1333334
+        value: 0.12212742
+        inSlope: -0.27151316
+        outSlope: -0.27151313
+        tangentMode: 1
+      - time: 3.9500003
+        value: 0.034577597
+        inSlope: 0.14096582
+        outSlope: 0.14096586
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.037068974
+        inSlope: 0.15630825
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Shoulder Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.48365855
+        inSlope: 0
+        outSlope: 0.013080238
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.47072753
+        inSlope: 0.016339138
+        outSlope: 0.016339138
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.46030566
+        inSlope: 0.0072902497
+        outSlope: 0.007290251
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.46351227
+        inSlope: -0.016881842
+        outSlope: -0.01688184
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.4802463
+        inSlope: -0.017859062
+        outSlope: -0.017859058
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.48385942
+        inSlope: 0.011534878
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Arm Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.26526505
+        inSlope: 0
+        outSlope: 0.00670731
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.27210388
+        inSlope: 0.008973786
+        outSlope: 0.008973786
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.27800205
+        inSlope: 0.004262929
+        outSlope: 0.0042629284
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.27614775
+        inSlope: -0.009664012
+        outSlope: -0.009664008
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.26702207
+        inSlope: -0.009286712
+        outSlope: -0.009286711
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.26516294
+        inSlope: 0.00586609
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Arm Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.03191573
+        inSlope: 0
+        outSlope: 0.0054969634
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.037514497
+        inSlope: 0.0075156665
+        outSlope: 0.0075156684
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.042533908
+        inSlope: 0.0036502685
+        outSlope: 0.0036502664
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.04093698
+        inSlope: -0.008300887
+        outSlope: -0.008300886
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.033332285
+        inSlope: -0.0075152223
+        outSlope: -0.007515222
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.031834535
+        inSlope: 0.004666107
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Arm Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.34077346
+        inSlope: 0
+        outSlope: -0.036903616
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.37779495
+        inSlope: -0.04801783
+        outSlope: -0.048017845
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.4090637
+        inSlope: -0.022343714
+        outSlope: -0.022343718
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.39929453
+        inSlope: 0.05109433
+        outSlope: 0.051094342
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.3503707
+        inSlope: 0.05056328
+        outSlope: 0.050563265
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.3402153
+        inSlope: -0.032065116
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Forearm Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.104397036
+        inSlope: 0
+        outSlope: -0.013471841
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.11720942
+        inSlope: -0.015618966
+        outSlope: -0.015618965
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.12682715
+        inSlope: -0.006478436
+        outSlope: -0.0064784354
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.123942174
+        inSlope: 0.015367288
+        outSlope: 0.015367284
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.107864685
+        inSlope: 0.018009486
+        outSlope: 0.018009486
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.10419207
+        inSlope: -0.011766988
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Hand Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.19154367
+        inSlope: 0
+        outSlope: -0.030197201
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.16034816
+        inSlope: -0.041456267
+        outSlope: -0.041456264
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.132842
+        inSlope: -0.02000974
+        outSlope: -0.020009745
+        tangentMode: 1
+      - time: 2.3833334
+        value: 0.13797948
+        inSlope: 0.04002531
+        outSlope: 0.0400253
+        tangentMode: 1
+      - time: 3.2000003
+        value: 0.17991135
+        inSlope: 0.04658566
+        outSlope: 0.046585657
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.19200188
+        inSlope: -0.026325813
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Hand In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -1.4448698
+        inSlope: 0
+        outSlope: 0.009391307
+        tangentMode: 1
+      - time: 0.8166667
+        value: -1.43548
+        inSlope: 0.012077101
+        outSlope: 0.012077104
+        tangentMode: 1
+      - time: 1.6333334
+        value: -1.4276758
+        inSlope: 0.0055468134
+        outSlope: 0.005546814
+        tangentMode: 1
+      - time: 2.4666667
+        value: -1.4292972
+        inSlope: -0.00989557
+        outSlope: -0.009895572
+        tangentMode: 1
+      - time: 3.2833335
+        value: -1.439678
+        inSlope: -0.0125205675
+        outSlope: -0.012520564
+        tangentMode: 1
+      - time: 3.9666667
+        value: -1.4448625
+        inSlope: -0.0006603957
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Shoulder Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 1.4042892
+        inSlope: 0
+        outSlope: -0.03501177
+        tangentMode: 1
+      - time: 0.8166667
+        value: 1.3690525
+        inSlope: -0.045676272
+        outSlope: -0.045676276
+        tangentMode: 1
+      - time: 1.6333334
+        value: 1.3392977
+        inSlope: -0.021282459
+        outSlope: -0.021282455
+        tangentMode: 1
+      - time: 2.4666667
+        value: 1.3455142
+        inSlope: 0.037887134
+        outSlope: 0.037887134
+        tangentMode: 1
+      - time: 3.2833335
+        value: 1.3848823
+        inSlope: 0.04700665
+        outSlope: 0.04700665
+        tangentMode: 1
+      - time: 3.9666667
+        value: 1.4042615
+        inSlope: 0.0024729103
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Shoulder Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.32175595
+        inSlope: 0
+        outSlope: 0.0016665458
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.32012507
+        inSlope: 0.002042057
+        outSlope: 0.002042057
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.3188177
+        inSlope: 0.000939668
+        outSlope: 0.0009396681
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.31894198
+        inSlope: -0.0011712327
+        outSlope: -0.0011712324
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.32036617
+        inSlope: -0.0021260998
+        outSlope: -0.0021260998
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.32172826
+        inSlope: -0.0016736817
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Arm Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.21051939
+        inSlope: 0
+        outSlope: -0.017531812
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.19290352
+        inSlope: -0.022801481
+        outSlope: -0.022801481
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.17807598
+        inSlope: -0.010582221
+        outSlope: -0.010582219
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.17946228
+        inSlope: 0.012919321
+        outSlope: 0.012919319
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.19509333
+        inSlope: 0.022861386
+        outSlope: 0.022861384
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.21019353
+        inSlope: 0.01965275
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Arm Front-Back
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.16288881
+        inSlope: 0
+        outSlope: -0.01482278
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.17784925
+        inSlope: -0.019433964
+        outSlope: -0.019433964
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.19053245
+        inSlope: -0.009097613
+        outSlope: -0.009097615
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.18900867
+        inSlope: 0.012254132
+        outSlope: 0.01225413
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.17487691
+        inSlope: 0.019575674
+        outSlope: 0.019575674
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.16310497
+        inSlope: 0.013113421
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Arm Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.041387115
+        inSlope: 0
+        outSlope: 0.01559168
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.02571405
+        inSlope: 0.020317087
+        outSlope: 0.020317081
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.01248554
+        inSlope: 0.009449791
+        outSlope: 0.009449795
+        tangentMode: 1
+      - time: 2.2166667
+        value: -0.0118988715
+        inSlope: -0.0094624525
+        outSlope: -0.009462452
+        tangentMode: 1
+      - time: 3.0333335
+        value: -0.027214382
+        inSlope: -0.02291955
+        outSlope: -0.022919554
+        tangentMode: 1
+      - time: 3.8666668
+        value: -0.041086104
+        inSlope: -0.005051276
+        outSlope: -0.005051275
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.04137601
+        inSlope: -0.0009511273
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Forearm Stretch
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.031751614
+        inSlope: 0
+        outSlope: 0.015660748
+        tangentMode: 1
+      - time: 0.8166667
+        value: 0.047481373
+        inSlope: 0.020312395
+        outSlope: 0.020312387
+        tangentMode: 1
+      - time: 1.6333334
+        value: 0.060683392
+        inSlope: 0.009434231
+        outSlope: 0.0094342325
+        tangentMode: 1
+      - time: 2.4666667
+        value: 0.059550177
+        inSlope: -0.011178677
+        outSlope: -0.011178676
+        tangentMode: 1
+      - time: 3.2833335
+        value: 0.04582831
+        inSlope: -0.020397097
+        outSlope: -0.0203971
+        tangentMode: 1
+      - time: 3.9666667
+        value: 0.03205876
+        inSlope: -0.018503286
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Forearm Twist In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.020303484
+        inSlope: 0
+        outSlope: 0.008352175
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.012127549
+        inSlope: 0.010283179
+        outSlope: 0.0102831805
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.00561753
+        inSlope: 0.00452453
+        outSlope: 0.0045245276
+        tangentMode: 1
+      - time: 2.2166667
+        value: -0.005348256
+        inSlope: -0.0045959144
+        outSlope: -0.004595914
+        tangentMode: 1
+      - time: 3.0333335
+        value: -0.0129330605
+        inSlope: -0.011597827
+        outSlope: -0.011597827
+        tangentMode: 1
+      - time: 3.8666668
+        value: -0.02013588
+        inSlope: -0.002746584
+        outSlope: -0.0027465848
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.020296456
+        inSlope: -0.00057283335
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Hand Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.23576044
+        inSlope: 0
+        outSlope: -0.017488897
+        tangentMode: 1
+      - time: 0.8166667
+        value: -0.25376526
+        inSlope: -0.0239155
+        outSlope: -0.023915492
+        tangentMode: 1
+      - time: 1.6333334
+        value: -0.26966265
+        inSlope: -0.011581788
+        outSlope: -0.01158179
+        tangentMode: 1
+      - time: 2.4666667
+        value: -0.2662556
+        inSlope: 0.020642294
+        outSlope: 0.0206423
+        tangentMode: 1
+      - time: 3.2833335
+        value: -0.24530423
+        inSlope: 0.024272226
+        outSlope: 0.024272226
+        tangentMode: 1
+      - time: 3.9666667
+        value: -0.23575643
+        inSlope: 0.00018223273
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Hand In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.96739805
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.96739805
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RootT.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.99619985
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.99619985
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RootQ.w
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.9607825
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.9607825
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftFootT.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.96640176
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.96640176
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightFootT.y
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Neck Nod Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Neck Tilt Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Neck Turn Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Eye Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Eye In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Eye Down-Up
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Eye In-Out
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Jaw Close
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Jaw Left-Right
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 2.1594473E-09
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 2.1594473E-09
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Toes Up-Down
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 3.0028338E-10
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 3.0028338E-10
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Right Toes Up-Down
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.84097296
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.84097296
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: Left Forearm Stretch
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -1.6253327
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -1.6253327
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Thumb.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.28010982
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.28010982
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Thumb.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.5237215
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.5237215
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Thumb.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Thumb.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.66963875
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.66963875
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Index.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.43053493
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.43053493
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Index.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.686284
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.686284
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Index.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.37465012
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.37465012
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Index.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Middle.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Middle.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Middle.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Middle.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Ring.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Ring.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Ring.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Ring.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Little.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Little.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Little.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: LeftHand.Little.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -1.7719721
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -1.7719721
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Thumb.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -2.1483836
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -2.1483836
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Thumb.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.20270738
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.20270738
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Thumb.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Thumb.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.66963875
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.66963875
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Index.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.43053487
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.43053487
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Index.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0.4290954
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0.4290954
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Index.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: -0.57489765
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: -0.57489765
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Index.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Middle.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Middle.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Middle.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Middle.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Ring.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Ring.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Ring.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Ring.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Little.1 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Little.Spread
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Little.2 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      - time: 3.966667
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    attribute: RightHand.Little.3 Stretched
+    path:
+    classID: 95
+    script: {fileID: 0}
+  m_PPtrCurves: []
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - path: 0
+      attribute: 7
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 9
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 10
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 11
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 12
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 14
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 16
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 17
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 18
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 19
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 20
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 21
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 23
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 24
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 25
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 26
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 27
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 28
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 29
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 30
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 31
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 32
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 33
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 34
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 35
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 36
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 37
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 38
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 39
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 40
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 41
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 42
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 43
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 44
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 45
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 46
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 47
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 51
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 52
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 53
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 60
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 61
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 62
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 63
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 64
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 65
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 66
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 68
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 69
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 70
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 71
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 72
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 73
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 74
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 76
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 77
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 78
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 79
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 80
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 82
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 83
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 84
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 85
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 86
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 87
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 88
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 89
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 90
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 91
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 92
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 93
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 2552059464
+      attribute: 1
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 4254880816
+      attribute: 1
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 670845740
+      attribute: 1
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 837810017
+      attribute: 1
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 3827278162
+      attribute: 1
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 2552059464
+      attribute: 2
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 4254880816
+      attribute: 2
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 670845740
+      attribute: 2
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 837810017
+      attribute: 2
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 3827278162
+      attribute: 2
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 2552059464
+      attribute: 3
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 4254880816
+      attribute: 3
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 670845740
+      attribute: 3
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 837810017
+      attribute: 3
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 3827278162
+      attribute: 3
+      script: {fileID: 0}
+      classID: 4
+      customType: 0
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 8
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 13
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 15
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 22
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 48
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 49
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 50
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 54
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 55
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 56
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 57
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 58
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 59
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 67
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 75
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 81
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 94
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 95
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 96
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 97
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 98
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 99
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 100
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 101
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 102
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 103
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 104
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 105
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 106
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 107
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 108
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 109
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 110
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 111
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 112
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 113
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 114
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 115
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 116
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 117
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 118
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 119
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 120
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 121
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 122
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 123
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 124
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 125
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 126
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 127
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 128
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 129
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 130
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 131
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 132
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    - path: 0
+      attribute: 133
+      script: {fileID: 0}
+      classID: 95
+      customType: 8
+      isPPtrCurve: 0
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StartTime: 0
+    m_StopTime: 3.966667
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_LoopTime: 1
+    m_LoopBlend: 1
+    m_LoopBlendOrientation: 1
+    m_LoopBlendPositionY: 1
+    m_LoopBlendPositionXZ: 1
+    m_KeepOriginalOrientation: 1
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 1
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_Events: []
