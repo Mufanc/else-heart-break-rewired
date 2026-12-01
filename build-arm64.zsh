@@ -4,7 +4,7 @@ set -eu
 project_root=${0:A:h}
 unity_editor=${UNITY_EDITOR:?Set UNITY_EDITOR to the Unity Editor executable.}
 temp_root=${TMPDIR:?Set TMPDIR to a short writable temporary directory for Unity.}
-output_app=${1:-"$project_root/build/Else Heart.Break().app"}
+output_app=${1:-"$project_root/build/release/Else Heart.Break().app"}
 unity_editor=${unity_editor:A}
 temp_root=${temp_root:A}
 output_app=${output_app:a}
@@ -22,8 +22,8 @@ fi
     print -u2 -r -- "TMPDIR is not a writable directory: $temp_root"
     exit 1
 }
-[[ "$output_app" == *.app && ! -e "$output_app" && ! -L "$output_app" ]] || {
-    print -u2 "Choose an unused .app output path: $output_app"
+[[ "$output_app" == *.app && ! -L "$output_app" && ( ! -e "$output_app" || -d "$output_app" ) ]] || {
+    print -u2 "Choose a .app output path that is not a file or symbolic link: $output_app"
     exit 1
 }
 

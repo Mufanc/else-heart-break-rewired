@@ -22,8 +22,8 @@ public static class OriginalStandaloneBuild
         if (!output.EndsWith(".app", StringComparison.OrdinalIgnoreCase))
             throw new BuildFailedException("The macOS build location must end in .app.");
 
-        if (Directory.Exists(output) || File.Exists(output))
-            throw new BuildFailedException($"The macOS build output already exists: {output}");
+        if (File.Exists(output))
+            throw new BuildFailedException($"The macOS build output is an existing file: {output}");
 
         if (scenes.Length == 0)
             throw new BuildFailedException("Enable the original scenes in Build Settings.");

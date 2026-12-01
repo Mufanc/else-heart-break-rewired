@@ -21,16 +21,12 @@ export UNITY_EDITOR="/path/to/Unity.app/Contents/MacOS/Unity"
 export TMPDIR="/private/tmp"
 
 just build
-open "build/Else Heart.Break().app"
+open "build/release/Else Heart.Break().app"
 ```
 
 上述路径是配置示例，脚本从环境变量读取。Unity 构建工具使用 Unix socket，临时目录路径过长会导致构建失败。
 
-默认输出为 `build/Else Heart.Break().app`，日志为 `build/Else Heart.Break().build.log`。输出路径须以 `.app` 结尾且尚未存在，可通过参数指定。
-
-```sh
-just build "build/Else Heart.Break()-dev.app"
-```
+默认输出为 `build/release/Else Heart.Break().app`，日志为 `build/release/Else Heart.Break().build.log`。再次运行 `just build` 会更新同一路径的应用和日志。可通过参数指定 `.app` 输出路径，已有普通文件和符号链接会被拒绝。
 
 独立应用包含运行所需的游戏数据。编辑器内运行时，从 Unity 打开 `project/`，游戏读取项目根目录下的 `InitData/`。
 
@@ -60,7 +56,7 @@ export DOTNET="$(command -v dotnet)"
 export EHB_MONO_CECIL="/path/to/Unity.app/Contents/Resources/BuildPipeline/Compilation/ApiUpdater/Mono.Cecil.dll"
 
 just rebuild-dlls
-just build "build/Else Heart.Break()-updated.app"
+just build
 ```
 
 `just rebuild-dlls` 从 `original-managed/` 中的原始 DLL 生成适配结果，写入 `project/Assets/Plugins/Original/`。日常构建直接使用这些处理后的 DLL。
