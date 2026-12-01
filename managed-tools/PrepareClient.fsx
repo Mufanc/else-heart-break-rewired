@@ -5,6 +5,7 @@
 #load "RainRippleHeight.fs"
 #load "ClipboardCompatibility.fs"
 #load "RelayReadAccess.fs"
+#load "ChineseCompatibility.fs"
 
 open System
 open System.Collections.Generic
@@ -176,6 +177,7 @@ let patchAssembly (assembly: AssemblyDefinition) =
         count <- count + RenderingCompatibility.restoreLines client (fun name -> unityTypes[name])
         count <- count + RainRippleHeight.apply client
         count <- count + ClipboardCompatibility.restore client unityTypes["UnityEngine.GUIUtility"]
+        count <- count + ChineseCompatibility.client client
 
     if assembly.Name.Name = "Assembly-UnityScript-firstpass" then
         let coc = DepthOfFieldCoc.restore client
@@ -223,7 +225,9 @@ for name in gameAssemblies do
         elif unityRoots.Length > 0 then
             let relayReadAccess = if name = "Relay" then RelayReadAccess.apply assembly.MainModule else 0
 
-            relayReadAccess + renameClientReferences assembly
+            let chinese = if name = "GameWorld2" then ChineseCompatibility.world assembly.MainModule else 0
+
+            relayReadAccess + chinese + renameClientReferences assembly
         else
             0
 

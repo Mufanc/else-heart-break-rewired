@@ -1,7 +1,12 @@
 {
   "name": "ApartmentProbe.Editor",
-  "references": ["ApartmentOpening"],
-  "includePlatforms": ["Editor"],
+  "references": [
+    "ApartmentOpening",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
   "autoReferenced": false,
   "overrideReferences": true,
   "precompiledReferences": [

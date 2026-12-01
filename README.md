@@ -38,6 +38,19 @@ just build "build/Else Heart.Break()-dev.app"
 
 场景、资源、C# 和着色器在 `project/Assets/` 中维护，修改后运行 `just build`。
 
+### 简体中文
+
+在新游戏的语言列表或暂停菜单的“切换语言”中选择“简体中文”。界面和对白使用简体中文；人物、地点、房间及其他程序标识保留原名，Sprak 源码和游戏内贴图保留原内容。
+
+对白词库位于 `InitData/Translations/ChineseSimplified/`，每行保持原文键，仅编辑右侧译文。翻译与术语约定见 `localization/style.md` 和 `localization/glossary.tsv`。所有译文由 LLM 编写，校验脚本负责检查覆盖、键、名称、代码和占位符。
+
+```sh
+python3 -m unittest discover -s localization -p 'test_*.py'
+python3 localization/validate.py . --require-complete
+```
+
+界面词条与语言入口在 `project/Assets/Opening/ChineseLocalization.cs`，字体与气泡排版在相邻的 `ChineseTextLayout.cs`。中文使用缝合像素 12px 简体比例版，字体与上游许可证位于 `project/Assets/Resources/Localization/`。修改词库或 C# 后运行 `just build`；修改 DLL 中的语言接入点后先运行 `just rebuild-dlls`。
+
 ### 重新生成游戏 DLL
 
 游戏 DLL 的兼容修改在 `managed-tools/` 的 F# 源码中维护。修改后，关闭当前工程的 Unity 编辑器，保留构建所需的 `UNITY_EDITOR`、`TMPDIR`，再配置以下变量。
@@ -64,7 +77,8 @@ just build "build/Else Heart.Break()-updated.app"
 | `project/Assets/Opening/` | 启动入口和运行时兼容代码。 |
 | `project/Assets/Editor/` | Unity 编辑器工具与 ARM64 构建入口。 |
 | `project/Packages/`、`project/ProjectSettings/` | Unity 依赖、项目设置和场景构建清单。 |
-| `InitData/` | 原版世界设置、剧情、Sprak 程序、NPC 日程与翻译。 |
+| `InitData/` | 原版世界设置、剧情、Sprak 程序、NPC 日程及语言词库。 |
+| `localization/` | 简体中文翻译规范、术语与词库校验。 |
 | `original-managed/` | 原始 DLL 基线与校验清单。 |
 | `managed-tools/` | DLL 兼容修改的 F# 源码与重生成脚本。 |
 | `justfile`、`build-arm64.zsh` | 命令行构建入口。 |
