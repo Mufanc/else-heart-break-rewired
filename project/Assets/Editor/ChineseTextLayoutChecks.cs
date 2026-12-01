@@ -215,15 +215,19 @@ public static class ChineseTextLayoutChecks
                 refresh.Invoke(layout, null);
                 if (rect.anchoredPosition != pendingPosition || rect.sizeDelta != pendingSize)
                     throw new Exception($"Pending {language} bubble type {type} was pulled onscreen before Start.");
-                // Match Bubble.Start's readiness marker, then verify layout still takes over.
+                // Start caches the rect before the game's Update assigns its first visible position.
                 typeof(Bubble).GetField("_rectTransform", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(bubble, rect);
+                refresh.Invoke(layout, null);
+                if (rect.anchoredPosition != pendingPosition || rect.sizeDelta != pendingSize)
+                    throw new Exception($"Pending {language} bubble type {type} was pulled onscreen before positioning.");
+
                 rect.anchoredPosition = Vector2.zero;
                 refresh.Invoke(layout, null);
                 if (language == "zh-Hans" && rect.sizeDelta == pendingSize)
                     throw new Exception("Initialized Chinese bubble was never measured.");
                 UnityEngine.Object.DestroyImmediate(instance);
             }
-            Debug.Log("BUBBLE INITIALIZATION PASS: speech and choices stay offscreen before Start in Chinese and English; initialized layout resumes");
+            Debug.Log("BUBBLE INITIALIZATION PASS: speech and choices stay offscreen until first positioning; initialized layout resumes");
         }
         finally
         {

@@ -122,15 +122,14 @@ public sealed class ChineseTextLayout : MonoBehaviour
 
         foreach (Bubble bubble in FindObjectsByType<Bubble>(FindObjectsSortMode.None))
         {
-            if (bubble.rectTransform != null && (int)bubble.bubbleType == 1) choices.Add(bubble);
+            if ((int)bubble.bubbleType == 1 && HasOriginalPosition(bubble)) choices.Add(bubble);
         }
 
         choices.Sort((left, right) => Rect(left).anchoredPosition.x.CompareTo(Rect(right).anchoredPosition.x));
 
         foreach (Bubble bubble in FindObjectsByType<Bubble>(FindObjectsSortMode.None))
         {
-            // Bubble.Start initializes animation and positioning after creation offscreen.
-            if (bubble.rectTransform == null) continue;
+            if (!HasOriginalPosition(bubble)) continue;
 
             Text text = bubble.transform.Find("Text").GetComponent<Text>();
             RectTransform rect = Rect(bubble);
@@ -159,6 +158,17 @@ public sealed class ChineseTextLayout : MonoBehaviour
 
         LayoutChoices();
         RemoveDestroyedObjects();
+    }
+
+    private static bool HasOriginalPosition(Bubble bubble)
+    {
+        RectTransform rect = bubble.rectTransform;
+
+        if (rect == null) return false;
+
+        // BubbleCanvasController parks new bubbles offscreen until the first position update.
+        Vector3 position = rect.localPosition;
+        return position.x != -9999f || position.y != -9999f;
     }
 
     private static RectTransform Rect(Bubble bubble) => (RectTransform)bubble.transform;
