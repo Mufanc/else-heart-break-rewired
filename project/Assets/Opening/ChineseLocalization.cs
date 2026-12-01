@@ -316,6 +316,7 @@ public sealed class ChineseLocalization : MonoBehaviour
         {"Options", "设置"}, {"Exit", "退出"}, {"Quit", "退出游戏"}, {"Back to game", "返回游戏"},
         {"Change Language", "切换语言"}, {"Can also be changed while playing", "也可在游戏中切换语言"},
         {"Screen Resolution", "屏幕分辨率"}, {"Fullscreen", "全屏"}, {"Full Screen", "全屏"},
+        {"Vertical Sync", "垂直同步"},
         {"Graphics Fidelity", "画面精细度"}, {"Best", "最佳"}, {"Post FX", "后期效果"},
         {"Master Volume", "主音量"}, {"Text Speed", "文本速度"}, {"Invert Camera Rotation", "反转镜头旋转"},
         {"Reset zoom between rooms", "切换房间时重置缩放"}, {"Save successful!", "保存成功！"},
