@@ -334,6 +334,7 @@ public sealed class ChineseLocalization : MonoBehaviour
         {"open bag", "打开背包"}, {"close bag", "收起背包"}, {"put down", "放下"}, {"put into bag", "放入背包"},
         {"take out", "取出"}, {"pick up", "拿起"}, {"interact", "互动"}, {"use", "使用"},
         {"open door", "开门"}, {"close door", "关门"}, {"unlock door", "开锁"}, {"lock door", "锁门"},
+        {"The door is locked", "门锁上了。"},
         {"sit down", "坐下"}, {"get up", "起身"}, {"stand up", "站起来"}, {"sleep in bed", "躺到床上"}, {"sleep", "睡觉"},
         {"answer", "接听"}, {"hang up", "挂断"}, {"dial", "拨号"}, {"call", "呼叫"},
         {"drink", "喝"}, {"eat", "吃"}, {"throw", "扔出"}, {"kick", "踢"}, {"kick lamp", "踢路灯"},
