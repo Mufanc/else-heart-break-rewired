@@ -13,6 +13,15 @@ public static class ApartmentOpeningEditor
         EditorApplication.playModeStateChanged += Changed;
     }
 
+    [MenuItem("Else Heart.Break()/Play First-Person Preview")]
+    private static void LaunchFirstPersonPreview()
+    {
+        if (EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) LaunchOriginal();
+    }
+
+    [MenuItem("Else Heart.Break()/Play First-Person Preview", true)]
+    private static bool CanLaunchFirstPersonPreview() => !EditorApplication.isPlayingOrWillChangePlaymode;
+
     public static void LaunchOriginal()
     {
         EditorSceneManager.OpenScene(EditorBuildSettings.scenes[0].path, OpenSceneMode.Single);

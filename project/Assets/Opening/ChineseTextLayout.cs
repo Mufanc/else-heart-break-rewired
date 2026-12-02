@@ -154,6 +154,8 @@ public sealed class ChineseTextLayout : MonoBehaviour
                 text.verticalOverflow = texts[text].overflow;
                 state.resized = false;
             }
+
+            FirstPersonPreview.PlaceSpeechBubble(bubble);
         }
 
         LayoutChoices();

@@ -6,6 +6,7 @@
 #load "ClipboardCompatibility.fs"
 #load "RelayReadAccess.fs"
 #load "ChineseCompatibility.fs"
+#load "FirstPersonInput.fs"
 
 open System
 open System.Collections.Generic
@@ -178,6 +179,7 @@ let patchAssembly (assembly: AssemblyDefinition) =
         count <- count + RainRippleHeight.apply client
         count <- count + ClipboardCompatibility.restore client unityTypes["UnityEngine.GUIUtility"]
         count <- count + ChineseCompatibility.client client
+        count <- count + FirstPersonInput.apply client (fun name -> unityTypes[name])
 
     if assembly.Name.Name = "Assembly-UnityScript-firstpass" then
         let coc = DepthOfFieldCoc.restore client
